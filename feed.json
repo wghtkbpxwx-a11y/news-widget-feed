@@ -1,17 +1,11 @@
 {
-  "generated": "2026-12-10T18:16:25+00:00",
-  "generated_local": "Thu Dec 10, 11:16 AM MST",
+  "generated": "2026-12-11T09:17:22+00:00",
+  "generated_local": "Fri Dec 11, 2:17 AM MST",
   "scores": [
     {
       "league": "NBA",
-      "text": "TOR @ MIL Thu 6:00 PM",
+      "text": "TOR 130 @ MIL 119 F",
       "url": "https://www.espn.com/nba/game/_/gameId/401937112/raptors-bucks",
-      "fav": true
-    },
-    {
-      "league": "NHL",
-      "text": "NSH @ VAN 7:00 PM",
-      "url": "https://www.nhl.com/gamecenter/nsh-vs-van/2026/12/10/2026020508",
       "fav": true
     },
     {
@@ -33,9 +27,15 @@
       "fav": true
     },
     {
+      "league": "NFL",
+      "text": "MIN 10 @ NE 9 F",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots",
+      "fav": false
+    },
+    {
       "league": "NHL",
-      "text": "EDM @ BUF 5:00 PM",
-      "url": "https://www.nhl.com/gamecenter/edm-vs-buf/2026/12/10/2026020499",
+      "text": "NYR @ DET 5:00 PM",
+      "url": "https://www.nhl.com/gamecenter/nyr-vs-det/2026/12/11/2026020510",
       "fav": false
     }
   ],
@@ -43,8 +43,8 @@
     {
       "league": "NHL",
       "team": "Canucks",
-      "last": "L 2-4 vs WSH",
-      "next": "vs NSH Today 7:00 PM"
+      "last": "L 1-5 vs NSH",
+      "next": "@ LAK Sat 8:00 PM"
     },
     {
       "league": "NFL",
@@ -69,59 +69,57 @@
     {
       "league": "NBA",
       "team": "Raptors",
-      "last": "W 117-111 vs CHA",
-      "next": "@ MIL Today 6:00 PM",
-      "record": "9-13"
+      "last": "W 130-119 @ MIL",
+      "next": "@ OKC Sun 1:30 PM",
+      "record": "10-13"
     }
   ],
   "layout": "v2",
   "must_know": [
     {
-      "title": "Bank of Canada hikes interest rate to 2.75% over inflation fears",
+      "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
       "source": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4QlB5WjRkdUFUbzA2Y3ppbC1SR1J5V2RsM3ZqdTBsV1dVTFNkUnlrQUJXUDRmTXRpd2ZYbkg5ZWlITzFaaEtPNnV2WnhDc0NaY19QVG9VY0Npdw?oc=5",
-      "ts": "2026-12-10T16:31:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04TG03b2w0X3d0SHZCdWVlOVY2UDFZVTluZkV6RWRkd05EX1NQZ0xtdG9tMWNMMEJxMVBvMG5RQ2pjSjNWMnJ2dHNOZVJvSmJKM2NoWnEybk9qQXF4bm1LNlpjRVF0bG9IRXhjUC0wQzVzS2oxOHlN?oc=5",
+      "ts": "2026-12-10T16:26:34+00:00",
       "category": "Money/Policy",
       "section": "National",
       "feed": "GN Rates & Housing",
-      "score": 11.74,
+      "score": 7.59,
       "hits": [
-        "interest rate",
         "bank of canada"
       ],
-      "sources": 38,
-      "severity": 5.5,
+      "sources": 15,
+      "severity": 2,
       "reason": "multi-source + severity"
     },
     {
-      "title": "Likely no Canada-U.S. trade deal before 2027, Rubio says",
+      "title": "Heavy rain triggers Vancouver Island flood warnings, forces resort evacuation",
       "source": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jQWR6MjVucVZ3c3R5RXpnbERremZMc3dNRktuQmFqcHFmckdUbnk5dS1iLUcxLWUtNDhOemh5TDY0SVdkaVBnTE51Y2M5Mk5hUzFfTFlZcU0?oc=5",
-      "ts": "2026-12-10T11:20:04+00:00",
-      "category": "Money/Policy",
-      "section": "National",
-      "feed": "GN Tariffs & Trade",
-      "score": 6.56,
-      "hits": [
-        "trade"
-      ],
-      "sources": 21,
-      "severity": 2.5,
-      "reason": "multi-source + severity"
-    },
-    {
-      "title": "NDP wants B.C. appointee fired for comparing Dr. Bonnie Henry to infamous Nazi",
-      "source": "Langley Advance Times",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVlkYmVqWmFmdUMzbjVkdDM0Vl9hRFl4dVI0MDFqUVY5ZDBlUS1TYlhVZFZ2S20zbEhuMTc4U3gwQVlXSUQ1RThYMDFuOTd3b1pMSXJvSDVpVl9zcEJacWVtMlR3eUNjR2gycnAweXNEajItTWdzSUhROUZrTG5qdEg4WjdzcUh2V2ZHWUpyVWp3Z2dPWnRpMXFGTUFLRWZOQ1RGZ21kdlNEX2V3dUViTVlZdWJBNFB5VXJ3Qg?oc=5",
-      "ts": "2026-12-09T21:37:47+00:00",
-      "category": "Local",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sdVFkMWdKb3ExY3ZRZEZiWmE1QzBBUDZaVEQxcFpvcGpuWVVZVjU1MWJ4UGl5YjRsemQwd1lJaDk2Sy01eml3S2p4c0MtallmdTV6RzJhOEpIQQ?oc=5",
+      "ts": "2026-12-11T03:13:05+00:00",
+      "category": "BC",
       "section": "Local",
-      "feed": "GN Langley",
-      "score": 7.81,
+      "feed": "GN BC Hazards",
+      "score": 10.17,
       "hits": [
-        "b.c."
+        "vancouver",
+        "evacuation"
       ],
       "sources": 6,
+      "severity": 5,
+      "reason": "multi-source + severity"
+    },
+    {
+      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "ts": "2026-12-11T08:43:58+00:00",
+      "category": "World",
+      "section": "World",
+      "feed": "GN Geopolitics",
+      "score": 5.42,
+      "hits": [],
+      "sources": 4,
       "severity": 3,
       "reason": "multi-source + severity"
     }
@@ -130,19 +128,34 @@
   "fantasy_refreshed": "2026-10-06T01:25:07+00:00",
   "items": [
     {
-      "title": "Nashville Predators at Vancouver Canucks - NHL Game Summary - Dec 10, 2026",
-      "source": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOVN0R1FkWEpSRWhTTms0YndhZ0VDZkJwYWRfQVZSc3R2OEVoSjNHdF9qUC1QOGFfMnNCVUlLVHEtSmRGcWVvVmZoLTlzU0lZQVgyQ0Z5dnRUbzVfYUd1T0RNM0tTd0xTSnJfbmwtTGRKT0hGZ0h3eEtSSkU5ODhIYkViMGFwZFV6SGE0bEtZUUtHbU1nYUdSemd3MXFUVUFtcHZNanVRQmVSUHdOXzRfdGt0SGJpUVFJVXN2ZE5nTGhJQmZVWWNRdW94WTBLdGZpU1FLamJlQ3hlRktjXzJfVkRkTmw3NUl1WWZXQ0FB?oc=5",
-      "ts": "2026-12-10T15:44:44+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 14.63,
+      "title": "Josi, O’Reilly net 2 apiece as Nashville Predators whip Vancouver Canucks 5-1",
+      "source": "Langley Advance Times",
+      "url": "https://langleyadvancetimes.com/2026/12/10/josi-oreilly-net-2-apiece-as-nashville-predators-whip-vancouver-canucks-5-1/",
+      "ts": "2026-12-11T04:32:16+00:00",
+      "category": "Local",
+      "section": "Local",
+      "feed": "Langley Advance Times",
+      "score": 15.83,
       "hits": [
         "canucks",
         "vancouver canucks",
-        "vancouver",
-        "nhl"
+        "vancouver"
+      ]
+    },
+    {
+      "title": "Nashville Predators at Vancouver Canucks: Game Central, How To Watch, Injury Updates",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbldOMUhoUDFLd1N5TmdaZ2F2TDlYTjhvdXRiZTJNZ0tnLVZ4ZTFtMWFfOG52MTA3ZE9Rb3J0NHpwVm5BT001c0hjaVQ5UmV0Zi0tWmRMNEt1Tl9kUndHeVhkVWJUQ0Q3bHl5RWpObDQ3akNhT2FYRFYxcFFESHBOZ1NBZFhjVEIxMFBXVnNQYXg0TE1keFk0RE9jNnNzYlBNSy0xUkFIMkVzbWotUGJNcmhFc0RuNlBxc3c?oc=5",
+      "ts": "2026-12-10T22:51:11+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 14.68,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "injury",
+        "vancouver"
       ]
     },
     {
@@ -153,7 +166,7 @@
       "category": "Tesla/EV",
       "section": "Tech",
       "feed": "GN Tesla",
-      "score": 12.66,
+      "score": 11.93,
       "hits": [
         "tesla",
         "model y",
@@ -162,69 +175,71 @@
       ]
     },
     {
-      "title": "Abbotsford Canucks sign forward Zach Urdahl to PTO",
-      "source": "Langley Advance Times",
-      "url": "https://langleyadvancetimes.com/2026/12/10/abbotsford-canucks-sign-forward-zach-urdahl-to-pto/",
-      "ts": "2026-12-10T17:49:33+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "Langley Advance Times",
-      "score": 12.43,
-      "hits": [
-        "canucks"
-      ]
-    },
-    {
-      "title": "Hazard pharmacist appointed to Kentucky Board of Pharmacy",
-      "source": "103.9 The Bulldog – Whitesburg, KY",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXV3OF9BRnNmeTVVSFByRWZ6YTgxSUo0WVpQdldRcExFQkV6OGYwMFJ6NWRHOF9sNzM5eXV0VkhoU0VuN0Zxb1FybmdiYjR3dGM0QzJQTWNuY0NPZ1BVeHFGTm92dGVYZEEta2NVSTB1UndENVUxN2pPa3NQa0tJSWpFSUVpSXM0cC1qdXRB?oc=5",
-      "ts": "2026-12-10T15:15:42+00:00",
-      "category": "Pharmacy",
-      "section": "Health",
-      "feed": "GN Pharmacy",
-      "score": 11.06,
-      "hits": [
-        "pharmacist",
-        "pharmacy"
-      ]
-    },
-    {
-      "title": "NY Giants, Seahawks Week 14 injury report from Wednesday's practice",
-      "source": "Bergen Record",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQzRJQTR3cGZSZFVkeDZxWDJtdmpHQ1M1UmMzVUltbDBPQ1NrOTY1ZFYwWWNpU095THo1cXhDdkhSUXMyYlo1Nmt0eDZCa0MzWTdrejUyTXNUTHJsaWtkZXFnMVpIOURhUXZhNWEzVm9jMWhuTUcwYW4xQjdRSWNsVUVsaTVRN2w5N0tka1E4R0NTdmpvUGV0TjlucWgwN2VDS1R1ZkFXa2d6Zk9RVXRPaHg0UE1TVm8?oc=5",
-      "ts": "2026-12-10T14:46:00+00:00",
-      "category": "Football",
+      "title": "Blue Jays might have lost in completed blockbuster trade with the Guardians",
+      "source": "Blue Jays Insider",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjU5ODl4MFdUdFNnWmhOdDgxWThqbXh0VUxPcHJidEJDdXl5WVRteFlIa2xZN2FJTkV0MkdXTm1zTS1MUnB0aWp5WHhRSHM2OFcxSUxfeHktSTNpVGQ5QTg4LXprbkJxd01xNTVpVXJTTnBCbXY5d01GTE54R2JUZ0JFdTIwa0xXeXhiN3dVTWJPRE11VFI1SlpOa3dyUWZXT253RkhFa3RaU29uSmdpbDJ4M05lbXpxUjFjNENvMzVMb1lHVllqNXNlNWpPN0E?oc=5",
+      "ts": "2026-12-11T00:43:38+00:00",
+      "category": "MLB",
       "section": "Teams",
-      "feed": "GN Seahawks",
-      "score": 10.99,
+      "feed": "GN Blue Jays",
+      "score": 11.38,
       "hits": [
-        "injury",
-        "seahawks"
+        "trade",
+        "blue jays",
+        "jays"
       ]
     },
     {
-      "title": "Is the Toronto Raptors’ slow start to the season a case of foul play?",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVlfMURWTjE5eDBsOW1FOFU2cG5vNFRZWnB6ZGNlNkl3bFQ2N0pLMUxncXBDVTZnaXFsX2RJWWZBQUNhLUN4bEVWZWdjcWlBNzEzdE52MmdLVkFoWUw2T21fazhITWVMLTFiYW1OM2ZMT3NIMWRaM2pDbjFGbE1xb2pSekEzdHBUNGFOTlR4SGZFYUxhbWc?oc=5",
-      "ts": "2026-12-10T11:01:18+00:00",
+      "title": "Toronto Raptors Full Media Availability| Post Game vs Milwaukee Bucks | December 10, 2026",
+      "source": "NBA.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVNuMUZjbnEteUpDdW9YZmtaT1FxcUFBcENmVGE3UTA5YnNMZnNFNFZMdHBEVC16TkQzTEpaYXE2bUtOTzhVMm5ZanRYSGJxR05tdEdyOTd3MVBSeGlQRUw1REt3RVRlRWFfQVNGU0VESG0yYzNGcnBKbVVZY0NrRjF3ejhwU29NVHpVVDBSYmFObGhkYUxUVkJHU0dKbldueGdmZ2UzbWRlNzVVZV9zVFN1ejBYN1ZVelVPUQ?oc=5",
+      "ts": "2026-12-11T05:25:17+00:00",
       "category": "NBA",
       "section": "Teams",
       "feed": "GN Raptors",
-      "score": 10.53,
+      "score": 10.95,
       "hits": [
         "raptors",
         "toronto raptors"
       ]
     },
     {
-      "title": "Anthropic and OpenAI headline $240M San Francisco housing pledge",
-      "source": "The San Francisco Standard",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2h4NjVEaEVjS2h0akttbmU4X1ZhUDgxRmx0aXZYNkRFYXVfV0k4MWdkT2gxTmVBRTY2a2VwZW5rYmNDQUVFaDA5SUZUSjJsWTN2VHk0MlFpanVCUHhMc0Y0NFd1RlV3ZS1ZeE5lbFlrY0NEbHdkX0ZKRUVqQTR6Vjl6WDM?oc=5",
-      "ts": "2026-12-10T12:20:00+00:00",
+      "title": "Week 14 Injury Report: Giants at Seahawks",
+      "source": "Seattle Seahawks",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hUzNHQ0tGR25IVi1JMzNub2NQdnZBWGN1YnIxdFZPbm5iUUwwYU00WW9HaTk5Uko3SVFjQV94ZjdBQ1BIUGlXNGkzbi0zdGNPbU1VeHFmZlVTTGtaWWVJQnZ1WWZBMnlIT1dnX1ExVjJPYkZiYkZPSHJR?oc=5",
+      "ts": "2026-12-11T00:36:03+00:00",
+      "category": "Football",
+      "section": "Teams",
+      "feed": "GN Seahawks",
+      "score": 10.36,
+      "hits": [
+        "injury",
+        "seahawks"
+      ]
+    },
+    {
+      "title": "Morganton Pharmacy Vandalized After Refusing Controlled-Substance Refill, Pharmacist Says",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHpTelQtMDZHT1NXTl9vbUVlZlZJOUtzdk10akhYaUtDOG43NGNPc2VJVnBPTnowLUVHV1BKdzkyZkM2c1B1SllObDdacWZWZHNOMTlPeDl3Ui1uQS01d0pIbnFlb0o2bVpwTVk3UG8zOVVreGtmSG5JZzhTRzRMM1g0NVd2THdvN3k4c0RJdnEwS2c?oc=5",
+      "ts": "2026-12-10T23:52:00+00:00",
+      "category": "Pharmacy",
+      "section": "Health",
+      "feed": "GN Pharmacy",
+      "score": 10.28,
+      "hits": [
+        "pharmacist",
+        "pharmacy"
+      ]
+    },
+    {
+      "title": "OpenAI, Anthropic commit $200 million to San Francisco housing fund amid affordability crisis",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnBxdUVpdGxNZmlBZnEwOUtwTF9NSjMzNTA5MFdGZ3NKaFJtVktmdHFoQzBjRnFOazV3Qk5GLW1DX2pMdjRxcVl3NEx4T0F1dmFQVUNCSm9YbkhmNlptOFg3NUUzUUg1c0JRbm45X0lnSlBxODdJaExXZXQ0TTRram9TbTRSV2lZMUF4M0E2Zw?oc=5",
+      "ts": "2026-12-11T03:13:15+00:00",
       "category": "AI",
       "section": "Tech",
       "feed": "GN AI",
-      "score": 10.18,
+      "score": 10.17,
       "hits": [
         "openai",
         "anthropic",
@@ -232,70 +247,117 @@
       ]
     },
     {
-      "title": "Rainfall warnings issued for Metro Vancouver amid atmospheric river deluge",
-      "source": "Vancouver Is Awesome",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcTl2Y3lJdWNVeHhjbG9JNmgwTnRNNm5wWEJLd2hwM01ESWF5WmVqQVBqS29UMlotLURDUWtUSWhSajR0X1BNX3JFUDZwR0JWWFdWODNNV2d4NDhuOWxLbmY4bGd4UXNiYkRjLTg0TW9zMjlBOGZEM3hRaTlUeDBOeWZSTGdKaXFUVWxQVjNPeHhSNnY0ZDdjZ24wRnZKS0xU?oc=5",
-      "ts": "2026-12-10T06:01:00+00:00",
-      "category": "BC",
-      "section": "Local",
-      "feed": "GN BC Hazards",
-      "score": 10.0,
-      "hits": [
-        "vancouver",
-        "atmospheric river"
-      ]
-    },
-    {
-      "title": "BREAKING NEWS | Bank of Canada Raises Interest Rate to 2.75% as Cost Pressures Persist",
-      "source": "EnergyNow",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0M2bGtILWF4OXdCTzRpOFZjWm5zYWlBZXVYcXNIbHU0M0trZzJLNng2VEQ2SW5XSy1WTzlZZUxIUGdXMm5qOFAxWlpqeFRrMnlzbW1LNVpQaTkwemFMYjRyQjNSdlJOOGRFWnBIV0VReUFNazQyMnItR1Z5OHJ0emYtVDYyZ3F0b29oeWJsMUpIR2dRY1lCbFBmMWtOQmJpYWJoaUFhZ1lOQ1dsLXdzRFhLTQ?oc=5",
-      "ts": "2026-12-09T14:58:14+00:00",
-      "category": "Money/Policy",
-      "section": "National",
-      "feed": "GN Rates & Housing",
-      "score": 9.9,
-      "hits": [
-        "interest rate",
-        "bank of canada",
-        "breaking"
-      ]
-    },
-    {
-      "title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3VlT2NIMmFKVDFCYTh0bWU5NGFRc2p1LTk2eWNhVFBjdHlGYnNkTnIweGMzdS1WR3k3YWtDMEZ5eXItNDVzUDd1MWRkaFJlSk5zZVF0N3VlenBaQTdadGZhSUp2a1VnQzBxNFZBMEtlS09mX3MwZUZZbWItbHpqUmR4bWxBRUotMC1jb1k2RTh3c1F3akZyZTA5U1p1b1JxNnlEV0RrVHh1bHpQbm4ydmFBeFlzT29a0gG-AUFVX3lxTE1hcWtQN0xlM2VibEs1UF80SHVBMjQwVGtJZTdRRDRXbkdFMU1lR1M3ZVY4YS1HUW1JWUJnd1EyaHAxR05iVUVXX0diQTNGSnRGVW9EUXNxRlpCWHgzUkRCNUt5ZXJfaG1XbnJVY2pxLWJnYWlNMThBendNblhDVEhOYkFDS2lFZDFBV2VJWndnVzVrdEJIVmRuRTJTZVdaVjVWaXpSUGRjOTFsVDB5Rm91d2dQQm1lNWFHcTJSOXc?oc=5",
-      "ts": "2026-12-10T05:40:00+00:00",
+      "title": "Oil Prices Fall as Easing Middle East Tensions Weigh on Markets",
+      "source": "PUKmedia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90QzM3bFBvdHlERlp6LV9DemNfd1pLLWpqZDY1MXJGWjdUYUQtVUtwem1wQkhaSGZTLW8xRzRCVVN3YWdsdktPSWkwU2I4bk5SZDJJ?oc=5",
+      "ts": "2026-12-11T06:36:00+00:00",
       "category": "World",
       "section": "World",
       "feed": "GN Geopolitics",
-      "score": 8.46,
+      "score": 9.61,
       "hits": [
         "middle east",
         "oil prices"
       ]
     },
     {
-      "title": "Volta's Springer Named in Government of Canada's G7 Critical Minerals Resilience and Production Alliance Announcement",
-      "source": "InvestorNews",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ080Z3Fqb0x6V2xxV3Q2NWNuTk9KQmxucWI3em9KYjFpeEhJUjFXNnZBck5VYmZrRDRWaGhMSDR3REIxWUpPaTZncEFMeE5aRlB6Vm1tMVFOc1dKaU9kWWNOM3lMOGFvT0MwMkx1cHJic3ppX3ZrVVRXeXdDbjJkMEdfQnRIOVV1RDhKODBSVS14MXdVcFBic1Jwd0NQNENmTEZlWFRRNUNoMDdvYnBvYjQyZEluUEJfRmZzbmtsd01lNGtsaW16dkZyWl9FcHJ4bVBfdUlXeFBjQXNDeDVZeTJXQkQ0WUFk?oc=5",
-      "ts": "2026-12-10T11:18:10+00:00",
+      "title": "BC Lions tickets on sale in Vancouver for Alouettes game",
+      "source": "TicketNews",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPal9Fc2xVMklScGtLUVdJRTUyZVNoekdnM0R3S1hqQjZxZTIwZUUxTzd0ZjJieTlJLVlURWJfanpRT1hBMklQYkF5MzdlX3c3aTlkTTRkd3VFb0luZEZ2ODhlOVNyT2FqRjRORm9hWkZoYW5hdFcxQU5jaklhTklqVnFBS2VUdXl0M0RaYjBhVW1UbW42eGtB?oc=5",
+      "ts": "2026-12-09T19:54:36+00:00",
+      "category": "CFL",
+      "section": "Teams",
+      "feed": "GN BC Lions",
+      "score": 9.45,
+      "hits": [
+        "vancouver",
+        "bc lions",
+        "lions"
+      ]
+    },
+    {
+      "title": "Atmospheric River Floods B.C. and Cuts Power to 50000 Customers",
+      "source": "cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jLTludHRPSzBfNGRXTHgyaWdSUzhBeGJxdkltSTNJLVR2SHZCQVQzUXdxV3g1VlJDMW1qTjJLOFZ3ejQ1THJtaE93cWRnMjJmU3JQRGJ6THhTcjZLc3RlaWpjeHlMNFpkQkFZT1EyY3pjdw?oc=5",
+      "ts": "2026-12-11T02:05:59+00:00",
+      "category": "BC",
+      "section": "Local",
+      "feed": "GN BC Hazards",
+      "score": 9.03,
+      "hits": [
+        "b.c.",
+        "atmospheric river"
+      ]
+    },
+    {
+      "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike",
+      "source": "Financial Post",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHFKR2d3MVBFMGdiLUc3UDd6ZjM2T21aLW91UGdKYnlMZ0FOSTd6RC1VTzhwSGpnY2txRHdLZkN5eWVHZ0RYMHY3NlJMWHNqZGdTMS1hZ3BObVdRWHRKMVM2OVEyaFhTZXd2c3JCeHFJRERRak9idlB2dV96NHBPRlNqZ0JMT1BE?oc=5",
+      "ts": "2026-12-09T21:21:25+00:00",
+      "category": "Money/Policy",
+      "section": "National",
+      "feed": "GN Rates & Housing",
+      "score": 8.0,
+      "hits": [
+        "interest rate",
+        "bank of canada"
+      ]
+    },
+    {
+      "title": "Sikh activist facing death threats says Carney puts trade over accountability with Modi visit",
+      "source": "CBC Canada",
+      "url": "https://www.cbc.ca/news/canada/toronto/inderjeet-singh-gosal-slams-carney-putting-trade-over-accountability-modi-visits-canada-9.7456477?cmp=rss",
+      "ts": "2026-12-10T23:13:44+00:00",
       "category": "National",
       "section": "National",
-      "feed": "GN Canada Post & Transport",
-      "score": 8.06,
+      "feed": "CBC Canada",
+      "score": 7.22,
       "hits": [
-        "g7"
+        "trade",
+        "carney"
       ]
     },
     {
-      "title": "Nashville Predators vs Vancouver Canucks, live updates, lineup, how to watch",
-      "source": "The Tennessean",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeXp4a0xhZlRWM21IQnZ1Y1N2cWR4SXgyX0lJcFo3XzlwY282TnVQektZa2RPSldNNWlqZDhpVTNnWjg2TmNBS0gtMHpvVVBJc1hDLVNRc3BBVnpCbUlEVGs0Rzl2NlVjcTN0TTluWDh5MDJKbnlza0hpSVBqcWRpWHBDOEFSVldmeWI1M2l0TWpOQmN4bVU0VHhXajNaemMyOTNIdGEyd0xSekpWWVlUMXdKNTRHU184azJoUUc1NTZmR1Y1aVlZRzZEamFmSkdnYnRkU09xb2FsWVdzRVV1Sg?oc=5",
-      "ts": "2026-12-10T18:00:00+00:00",
+      "title": "Nashville Predators at Vancouver Canucks - NHL Game Summary - Dec 10, 2026",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWRaSW42T1VJMFEzU0ljUUJYcnRFbHA3bDZHUWhNaWM5NlJOc2NQUEk3T19Xa3BxZlI5Yl9ZY3loenF6NFktc0pJYkZIQWlZQm12N01TSXRpX0FKbGVPRGY0LXM4d19RS25iM2JyUUpTNXduUmZWSUJ3Y095OWxHdHhDamsyN3ZmbUdMRWtXbV9IM1BhSmVqdUd6TG95d3hUQ00zX25JMElBWXhUSk11eFhXSTdCdkQtRjIzNU9ZSTh5cHIxOHA5ck9lMWUxeWU4WHFUOUxDVHJWNEVVOHNMSDFhVWlKVXNYRTY1VUdXZw?oc=5",
+      "ts": "2026-12-11T04:38:20+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 14.46,
+      "score": 14.34,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "vancouver",
+        "nhl"
+      ]
+    },
+    {
+      "title": "NHL Rumours: Vancouver Canucks Seeking to Inject Sandpaper Into Their Lineup",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmRTSDdHWkhQaENtd2JMZ1d1aThiYW1RaTh1QkhNUnY3TEhpVy1za3MwMm1yemh5X3Nwa20zc01zUFlUalIzMkVfc2tSMm1DVEFCbTNpQUh4cmV2SUs2UGRqYVptQWtIdkQxMDdFN2RHU3BwUExJTHJmaVU2RHpZdFBDZDE4bU1yU2RaazZ0YUVfRFRk?oc=5",
+      "ts": "2026-12-11T03:19:00+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 14.18,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "vancouver",
+        "nhl"
+      ]
+    },
+    {
+      "title": "Ryan O'Reilly with a Goal vs. Vancouver Canucks",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDZSX3RXbHFSTk1MWm1kWVRKazl4SGtDZzNrVS1idUllelVoekU1TVdvTjFEUkR3bHJOY1d4c1gxOU1lbHZ6ZXRSaGp3ZXdQREM5RElZS1l5eFhxOFhaOWRzM19HbUFsN3dFTTNGSVNUZ1JCM3BUQ25KNzRkZWtQU1VfeGFfX1EtVUluUkZn?oc=5",
+      "ts": "2026-12-11T04:34:00+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 13.83,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -303,46 +365,17 @@
       ]
     },
     {
-      "title": "Vancouver Canucks - Los Angeles Kings - Dec 12, 2026",
-      "source": "NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Y3oyaTdLR1Ztb3JMbnBVX0ZsZTdPbWlqTzY3Z1o1MzV2bi1UZHNfdmY5VmVsUEdkaU41ZWxxRktNaVVzZE9mZWd1WHlIM0Z6WVhMc2s3YUJ4RDF1TlFBQXZSbHV4ODItQXFRem1ZOEE?oc=5",
-      "ts": "2026-12-10T17:01:08+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 14.31,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Report: Vancouver Canucks are Looking for Toughness",
-      "source": "WFAA",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSXB0ZjQ3S1VnS2VJdzV0bjZqdXZkMEFoTEcwbkdQSnNQUWdKbGpnbmdBR2Zha0VFYmJ1YjR2VnJyMWZtT0lrMG9JYW1uaGh6ZVl1UXVzWHB4NjM3WmV6LWwtUHZHSW1NLVl3TFc4VWVKNVFwaFRfcFRFZFZpamprQXA1VmhDQWlRZUpPa2x0YlBrUnRWcEJ4R1dENklNa0g0amZZWVJaTzhpbG1BMk9HZzd0NEdJdnd6Q193WkY4R0pUbnZmNzBoa2NXTDR4QmIyNU54R0w1bHZRVENWVkc1Z0wtcXJlejlHYjBaRHByUG8ya0k?oc=5",
-      "ts": "2026-12-10T15:06:50+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 14.04,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Winter winds bring Langley outages, damage",
-      "source": "Langley Advance Times",
-      "url": "https://langleyadvancetimes.com/2026/12/10/winter-winds-bring-langley-outages-damage/",
-      "ts": "2026-12-10T16:57:00+00:00",
+      "title": "Nashville Predators trounce Canucks 5-1 for Vancouver's ninth straight loss",
+      "source": "Vancouver Is Awesome",
+      "url": "https://www.vancouverisawesome.com/national-sports/nashville-predators-trounce-canucks-5-1-for-vancouvers-ninth-straight-loss-13120016",
+      "ts": "2026-12-11T04:35:53+00:00",
       "category": "Local",
       "section": "Local",
-      "feed": "Langley Advance Times",
-      "score": 12.3,
+      "feed": "Vancouver Is Awesome",
+      "score": 12.84,
       "hits": [
-        "langley"
+        "canucks",
+        "vancouver"
       ]
     },
     {
@@ -353,7 +386,7 @@
       "category": "Local",
       "section": "Local",
       "feed": "GN Langley",
-      "score": 12.19,
+      "score": 11.45,
       "hits": [
         "langley",
         "surrey",
@@ -361,58 +394,33 @@
       ]
     },
     {
-      "title": "Drugs, cash, replica weapons seized at Langley City home",
-      "source": "Langley Advance Times",
-      "url": "https://langleyadvancetimes.com/2026/12/10/drugs-cash-replica-weapons-seized-at-langley-city-home/",
-      "ts": "2026-12-10T16:02:00+00:00",
+      "title": "Winter construction advisory issued for Surrey-Langley SkyTrain",
+      "source": "Surrey Now-Leader",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGowTDA5R2Y4RmxJNGxnRHVid3RjS182ejBsNGl1OXdEZXJONVo5TUFGSzd5Yjk4RHBnYnhXd05HTWVxNFRUV3pvYVdKaGplS3NuUWhmRVNSWmU1QUlxLU9pRldjRHhWTlNIOEoyU0t6MkFMYWN3SG53TDlXcFFfc1pHNVhwYko5X0tteWVYUWZTSTEzWDVIN015TEhXYTNnbzI0LXdR?oc=5",
+      "ts": "2026-12-09T19:31:07+00:00",
       "category": "Local",
       "section": "Local",
-      "feed": "Langley Advance Times",
-      "score": 12.17,
+      "feed": "GN Langley",
+      "score": 11.43,
       "hits": [
-        "langley"
+        "langley",
+        "surrey",
+        "skytrain"
       ]
     },
     {
-      "title": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time to Buy?",
-      "source": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQempkeFQ5Q3BmakwzaGhJN3dHa3BvTV9IZDlLbW81eHVWRW91cGlfR3hfUER6bTVLSS13VDBxZGxYZDlHaHM2bEd6RE9YZHRMekdnOHREVk9oLU1xUEIwdDF3MlJaeDVSREdmLThDSE1CSHp4bTlyRXE5dlRsYmpSOTNyNFg4ZXc1TlBhYmlpVjRYV0Q3RFdRR1lyNnRJVm5YV3hTcTRIMVIxaDNCYkVWdkZ1NVlWeEhyZWUyN1ZYTTdNNVZ1UWd3SzZuX3dYYUdTVExoWGtYNkpIY09GTC1mOTVMMjNYZUFtQ2tXSVFNSmNfMnFsYU5MdVc5MA?oc=5",
-      "ts": "2026-12-10T17:26:18+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.87,
+      "title": "Blue Jays suddenly linked to Cubs All-Star free agent outfielder",
+      "source": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ISzFwWERXcWlmZEp5QjhWS0RhRTlwYzBaV3ZJZ2JGOWdYTFJiRDRPaVV6S0o5VFViMWFLT3NIMFJiRHR6WjhGalowd0tPQXlPY1JsQzMtazViNm8wcXdYN0NQdUVtalV1M0hDMnM2Zkg0OXNUYVdBd25CaDZodW8?oc=5",
+      "ts": "2026-12-10T22:15:18+00:00",
+      "category": "MLB",
+      "section": "Teams",
+      "feed": "GN Blue Jays",
+      "score": 11.12,
       "hits": [
-        "tesla",
-        "fsd"
-      ]
-    },
-    {
-      "title": "At Tesla, Three in Four North American Buyers Take FSD at Purchase. Who Needs SpaceX?",
-      "source": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLXRiRkxUeWNjWFpjd19aTFJjQXprbE5zdlBxdTBHeWQyRFRIWklYNTNqc090UGZ0dWx1MGN2Q1ZyWXczd1c2dXRad2MzdXBLQ1hzeWdrY2hZV1FQeVJ3aUhnTTlQdHJRMnhaRXdRWGFsTWpfM2RCcGtITzFjTlNYbjdVUnhhdGdNWDZySFZRMkJDRG1wejI3bVdSVVdHTkxTb0w4T1F5Vmk3ZTdEbW5tbGFMMW5JTEFCdnNVc1dB?oc=5",
-      "ts": "2026-12-10T16:18:45+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.71,
-      "hits": [
-        "tesla",
-        "fsd"
-      ]
-    },
-    {
-      "title": "Tesla expands FSD test drives to every store in China",
-      "source": "Drive Tesla Canada",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCV1NONXBEb2l2aDRZV3NGYmwxZ2tnVWI4VWh5Z3RvX2NKOU9CeV9RRDB0N2ZGeVlYdlVyaFg1dFVyaTVvYWNwYy1vOTZfa2RXNjZ2YnRua1hKTnJCWUhUeG1HM3oyUHJDLTBhVWJQdWMzeEFKczhEcQ?oc=5",
-      "ts": "2026-12-10T15:53:00+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.65,
-      "hits": [
-        "tesla",
-        "fsd"
+        "agent",
+        "blue jays",
+        "jays"
       ]
     }
   ],
@@ -421,8 +429,8 @@
     "Global News BC": "ok (10)",
     "Vancouver Is Awesome": "ok (20)",
     "Langley Advance Times": "ok (10)",
-    "GN Langley": "ok (51)",
-    "GN BC Hazards": "ok (34)",
+    "GN Langley": "ok (41)",
+    "GN BC Hazards": "ok (36)",
     "CBC Canada": "ok (20)",
     "CBC Politics": "ok (20)",
     "Globe and Mail Canada": "ok (100)",
@@ -430,28 +438,28 @@
     "Bank of Canada": "HTTP Error 403: Forbidden",
     "GN Rates & Housing": "ok (100)",
     "GN Tariffs & Trade": "ok (100)",
-    "GN Canada Post & Transport": "ok (33)",
-    "BBC World": "ok (35)",
+    "GN Canada Post & Transport": "ok (41)",
+    "BBC World": "ok (31)",
     "CBC World": "ok (20)",
     "GN Geopolitics": "ok (100)",
     "GN Pharmacy": "ok (100)",
-    "GN BC Health": "ok (31)",
-    "GN Health Policy": "ok (1)",
+    "GN BC Health": "ok (27)",
+    "GN Health Policy": "ok (2)",
     "GN Canucks": "ok (100)",
-    "ESPN NHL": "ok (13)",
+    "ESPN NHL": "no element found: line 1, column 0",
     "GN Seahawks": "ok (100)",
-    "ESPN NFL": "ok (27)",
-    "GN BC Lions": "HTTP Error 429: Too Many Requests",
-    "GN Blue Jays": "HTTP Error 429: Too Many Requests",
+    "ESPN NFL": "no element found: line 1, column 0",
+    "GN BC Lions": "ok (96)",
+    "GN Blue Jays": "ok (100)",
     "GN Raptors": "ok (100)",
     "Electrek Tesla": "ok (150)",
     "GN Tesla": "ok (100)",
     "The Verge AI": "ok (10)",
     "GN AI": "ok (100)",
-    "GN Local Safety": "ok (54)",
-    "GN TransLink": "ok (39)",
+    "GN Local Safety": "ok (60)",
+    "GN TransLink": "ok (36)",
     "GN BC Election": "ok (100)",
-    "GN Cost of Living": "ok (45)",
+    "GN Cost of Living": "ok (48)",
     "GN Apple": "ok (100)",
     "GN AI Health": "ok (1)",
     "fantasy": "no roster on this runner: carried over 0 items from previous feed",
