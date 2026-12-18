@@ -1,7 +1,13 @@
 {
-  "generated": "2026-12-18T12:49:48+00:00",
-  "generated_local": "Fri Dec 18, 5:49 AM MST",
+  "generated": "2026-12-18T19:46:10+00:00",
+  "generated_local": "Fri Dec 18, 12:46 PM MST",
   "scores": [
+    {
+      "league": "NBA",
+      "text": "GS @ TOR Fri 5:00 PM",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910139/warriors-raptors",
+      "fav": true
+    },
     {
       "league": "NFL",
       "text": "SEA @ PHI Sat 3:00 PM",
@@ -28,14 +34,8 @@
     },
     {
       "league": "NHL",
-      "text": "CHI @ OTT 11:00 AM",
+      "text": "CHI 1 @ OTT 0 LIVE",
       "url": "https://www.nhl.com/gamecenter/chi-vs-ott/2026/12/18/2026020560",
-      "fav": false
-    },
-    {
-      "league": "MLB",
-      "text": "CLE @ CIN Thu 10:00 PM",
-      "url": "https://www.espn.com/mlb/game/_/gameId/401917876/guardians-reds",
       "fav": false
     }
   ],
@@ -84,46 +84,49 @@
       "category": "Local",
       "section": "Local",
       "feed": "GN Langley",
-      "score": 10.35,
+      "score": 9.8,
       "hits": [
         "b.c.",
         "eby"
       ],
-      "sources": 20,
+      "sources": 22,
       "severity": 5,
       "reason": "multi-source + severity"
-    },
-    {
-      "title": "N.W.T. community declares state of emergency over ongoing power outage",
-      "source": "CBC Canada",
-      "url": "https://www.cbc.ca/news/canada/north/aklavik-declares-state-of-emergency-over-ongoing-power-outage-9.7465687?cmp=rss",
-      "ts": "2026-12-17T17:14:19+00:00",
-      "category": "National",
-      "section": "National",
-      "feed": "CBC Canada",
-      "score": 3.88,
-      "hits": [],
-      "sources": 1,
-      "severity": 8.5,
-      "reason": "alert + severity"
     }
   ],
   "fantasy_items": [],
   "fantasy_refreshed": "2026-10-06T01:25:07+00:00",
   "items": [
     {
-      "title": "San Jose Sharks - Vancouver Canucks - Dec 19, 2026",
-      "source": "NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0VPd21aWFZreVllWTdqUm9OLWstajQwdkJIdGF2VjBGNWh4Y2hkUmQwbzExbVlFU1o0c3loQ1JXMnVNd2JqYzMxdHNFR3RneFJ5bFhfUHdNeWdGNXpOajN5QkhYaG9qSEVhV2FyN3k?oc=5",
-      "ts": "2026-12-18T11:01:46+00:00",
+      "title": "Elias Pettersson leaves Vancouver Canucks game after frightening NHL collision with teammate Paul Cotter",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTC1YZ0VMRVhEeDhZamFQU1JQb09tWi1hTkNwVXpvUDR1ZnFmUjNvYzAxY1ZuZlRKZU1oSHJzSUpyX0IyNHBXalFRbzZzaWYzaG9yRFBPbnpxOHR6aUY5SVkwZ0NvclRWdGxvWWNIMUI1UVk0UzIwa1Q3LWJBaXlscmhDQV9hTlFGbGo1Yk1va1pnd25JUmpERFZTR21GVjR3MXhESkZrbGVLaEkwNk14emRRSXp3b1JFbjNKUEptRXN6VHJyOVE1N3lOQ2hLTGJsczgxdXVhMTZXRXpFaEdYb0V4cXpzdE5uWERIaXhkbGt5TFVrZzRGTGpzX3ZwZXQzemdDVTVkTGxTRlNYcklzMVJfdWVEcGx4R3lZMnpaSkN1eVlYZ01ObkFQZUdmQdIBswJBVV95cUxQdUJIXzYya1RZYjZZTW1KV2lOOXNkYzdVbVJuT3VySG93bVlxcXRMVWxoQlJnWlRNMHNQdDEySXBpVUpyYXU5bXJZWldHdG8xVGxoRmJKcC0xS3VBY2VtaDM2V2RMeTNvQWwxeEVORm5qVUYyWUtKRmZmMmg3ZlJrTFZmZ3gxdWRxV1lzVUdsSmFQOVdzMk5yeEVGT0UxUUZ5UjNYQzFQMnV1alhOZ3I3b3VydS1KOUZ1TFJGVjh2ZTV0SVkxcXJFWjhQem1PeVJhckpzbUlUTzBPaFBTZmFtdG9zaklxVl9KeTg3U3ZrbFU4WkFZMWMwVnFNbTgxYk9RalNzZXdYLTFNSDRRcE9UWjZCMVhMd2VweGk5Ti1sVTNaWUJiTnh2cnM2ZEYxaHltZ0pN?oc=5",
+      "ts": "2026-12-18T15:19:00+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 14.23,
+      "score": 17.37,
       "hits": [
         "canucks",
         "vancouver canucks",
-        "vancouver"
+        "pettersson",
+        "vancouver",
+        "nhl"
+      ]
+    },
+    {
+      "title": "Toronto Raptors Injury Report vs. Golden State Warriors (Dec. 18)",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSm92d3QzUjh3RlRtT29ZOWVVb0NyOVJnU2ZxSURpaWFONzhUa0dxZ29hZXFSbjk4a0VUNkdWRkd3V01IOFdEcmNicTVLckh2eFlOeHlkV3pKU1VyRTZoMk1ZeWhxNDNISjU2cjgtZzVpeHl0S01EZTVFYU1xTFlObXZLVDRaOUhFRkJyRVdB?oc=5",
+      "ts": "2026-12-18T15:14:07+00:00",
+      "category": "NBA",
+      "section": "Teams",
+      "feed": "GN Raptors",
+      "score": 12.36,
+      "hits": [
+        "injury",
+        "raptors",
+        "toronto raptors"
       ]
     },
     {
@@ -134,7 +137,7 @@
       "category": "MLB",
       "section": "Teams",
       "feed": "GN Blue Jays",
-      "score": 13.23,
+      "score": 12.35,
       "hits": [
         "trade",
         "agent",
@@ -150,7 +153,7 @@
       "category": "Tesla/EV",
       "section": "Tech",
       "feed": "GN Tesla",
-      "score": 12.61,
+      "score": 12.0,
       "hits": [
         "tesla",
         "fsd",
@@ -158,46 +161,62 @@
       ]
     },
     {
-      "title": "Drug deaths in Langley rose by two in October",
-      "source": "Langley Advance Times",
-      "url": "https://langleyadvancetimes.com/2026/12/18/drug-deaths-in-langley-rose-by-two-in-october/",
-      "ts": "2026-12-18T12:00:00+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "Langley Advance Times",
-      "score": 12.37,
-      "hits": [
-        "langley"
-      ]
-    },
-    {
-      "title": "Golden State Warriors Release Injury Report vs. Toronto Raptors (Dec. 18)",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSFJIak1UWk9RQUdveVNRQUlFd2RNcXZtNVhLaHNmbmVoT3F3eHlDeklSSnlleXozZ1cySW1oNHZ0Vm9SNzdKWkdfOUlxdm5UU3lBckNmVjRpVHljZUY3QWRfZDlYamhNZUlFOWZseWZBcWJZYkk2U0Y3TEhqMHhOTUdMd29QVEVWem02MkRBWWM3M1k?oc=5",
-      "ts": "2026-12-18T03:45:00+00:00",
-      "category": "NBA",
-      "section": "Teams",
-      "feed": "GN Raptors",
-      "score": 11.82,
-      "hits": [
-        "injury",
-        "raptors",
-        "toronto raptors"
-      ]
-    },
-    {
-      "title": "Eagles injury update: Dallas Goedert and others ruled out vs. Seahawks",
-      "source": "NBC Sports Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZEt4enlfdVdNck5lWHNvRXQ5dFFWNmNGTzIwWG1zZXBtR3F1NmVWSmF4M3h4c1FjUWhuNmcwRHc5X3BfLUk5aFhiQVZWZXo1NXp2M0V0MllMcDVIVmhqVHJ4eTRobzJmeFYyb1NBLWhxb05vQURIXzJqcTljWG5qTDRqVFRIZ2FBWFQ2cGNkNHBqSjhVMDN3REpxNXp1aTRGdjZzOHVPRGQtR1dvU1V1ZFQ2cUNwTGU2cjkzamJ0dmx3bVBuS2YtbnVIekxJWW5PUVljaNIB3AFBVV95cUxQd0JTT0l2eG9uajhOSW0wbVhxMXFNN2RjZW9uLUtDMFBKeUZ2Tkp1cEp5czFpeHU4UUVRZ2FraWlHNVhXVXlzam5lbW9wcnZod0NsczNsQ3NBMEpOYmxDQXFkcFlBeVd0Q3AtT2hhRnFVUGR2bW5LTW5LQUZlMmlPaGV1WVI1R3ctRGlWQW9ZMlFFeUFDOEx1Q3NLdG5DTE0wYjdQVWhxV0M1aWp6ekRqWFZla2p1azVvTUZzQzFDTFR6dkpPalJSZnVMOUNpVjRTU2EzMDhRQVppbXAy?oc=5",
-      "ts": "2026-12-17T17:32:12+00:00",
+      "title": "Watch Colin Cowherd explains why the Seahawks and Sam Darnold own December - The Herd with Colin Cowherd",
+      "source": "FOX One",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX245VkNZNkl4QUkyMFdWXzVmcS1RLVM4TXptVU1wRE1sdGpXc1BYSFQ0UVVZSzFFc0NxNi1HRndaRjhEX1pBYnVrNmp3ekZzeC1QcEVPTEdBNVoxQ1R4YzhuX0M2T0s0ckxhcnlaY0VQWnVRYnZsV2Rlc2NYOFJoQ1VTLVExWmRoNWxrSFA0ekFJTG5jVjg3b1lyc0NaNHJzQVR6Slc3ZFdubkJYSnRDR29aS1h2eGZGcFg2QQ?oc=5",
+      "ts": "2026-12-18T18:49:56+00:00",
       "category": "Football",
       "section": "Teams",
       "feed": "GN Seahawks",
-      "score": 11.4,
+      "score": 11.86,
       "hits": [
-        "injury",
         "seahawks",
-        "ruled out"
+        "sam darnold"
+      ]
+    },
+    {
+      "title": "Surrey Langley SkyTrain guideway tops 75%, road work next",
+      "source": "Railway Supply",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOV96ZUZPa2g1NmY1bXV6bXRzNnl2Nzk3QmZWVUlrX1k1WVFxS3ZaYkVfMzhzYjVtWEVKbXZKbll6am4yMC1fak92aEVBdXRyaDBjeHpnY3ZYME9iLUVDUlIzS2MyMEQ3aWNRMHV0ODN4SEM0RHZPanU4VUxtdVdzWF9YMEpsZXc2V3NZ?oc=5",
+      "ts": "2026-12-17T09:30:28+00:00",
+      "category": "Local",
+      "section": "Local",
+      "feed": "GN Langley",
+      "score": 11.57,
+      "hits": [
+        "langley",
+        "surrey",
+        "skytrain"
+      ]
+    },
+    {
+      "title": "Grok Bot Adds Apple CarPlay Support on iPhone",
+      "source": "iPhone in Canada",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2NGxael9kVE5KWkNseG5vaGY2Uzd5OGxjWXY2U1hSSmNfMkRHOWpFcWkwek9JQ0tVb1dicVhRZXVsSGhYQVdfbFVQR0dDeVRZX3Q4Zm5WdW1GV3VqNGNkejNLOHVobkN2dTlVVGpVeDNKZw?oc=5",
+      "ts": "2026-12-18T19:27:17+00:00",
+      "category": "AI",
+      "section": "Tech",
+      "feed": "GN AI",
+      "score": 10.45,
+      "hits": [
+        "grok",
+        "iphone",
+        "apple"
+      ]
+    },
+    {
+      "title": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs?",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COVZMSWVlZDRfUVB4ejJrbGx0NXBTemdlNUhwdFdyUVNoVnZjeV9HQUhmTWJ5S0FmM0dZaTN0cGR2U2ZYVGZNZHlHNlZKUEhWcjVua0otTngzalU2N3hySGYxZkRlbC0tdW1xTVhpNU9GSEIyQkpXQ0pLbzQ4QW8?oc=5",
+      "ts": "2026-12-18T19:18:03+00:00",
+      "category": "Money/Policy",
+      "section": "National",
+      "feed": "GN Tariffs & Trade",
+      "score": 10.43,
+      "hits": [
+        "trade",
+        "tariffs",
+        "carney"
       ]
     },
     {
@@ -208,11 +227,39 @@
       "category": "CFL",
       "section": "Teams",
       "feed": "GN BC Lions",
-      "score": 10.38,
+      "score": 9.94,
       "hits": [
         "vancouver",
         "bc lions",
         "lions"
+      ]
+    },
+    {
+      "title": "Medicare Payment Could Help Pharmacist Prescribing Scale | ASHP Midyear 2026",
+      "source": "Drug Topics",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONlplWmFsRk15T1hYTXBTazBFeHNlV0xuRXVhNl93WEtvTVNlNnNRMVQ5MHFLRWFHeF85NHhtRTZJcVpKd18xT2dhR185ZWVSSGdjOElicklCSEJOSjNLQnh5bnRfYm9ET2VBLWpBOUdwU3BDN3prUGZVd0tKelRYUmktSFZGX04tVlR0QTJrRWFLUQ?oc=5",
+      "ts": "2026-12-18T15:11:22+00:00",
+      "category": "Pharmacy",
+      "section": "Health",
+      "feed": "GN Pharmacy",
+      "score": 9.85,
+      "hits": [
+        "pharmacist",
+        "prescribing"
+      ]
+    },
+    {
+      "title": "Middle East Supply Concerns Underpin Crude Oil Prices",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXBpbUxmM2d0NkhWdnZQR3NxUFlibEhzbU50TjV5NGFFWE84Vm5SQ19ZQndNcjd0dEl6Uk5kM3haeTdwN2lRT1BRQkRmZ0J3QXlGSGRpMVBFaUEyVlN2TmRUeGtZT2hVVTNpdGE2U3RBRGJWLWcwU3N6ME14djF3SEczRWxaRGZGU2ZXaFZR?oc=5",
+      "ts": "2026-12-18T18:11:00+00:00",
+      "category": "World",
+      "section": "World",
+      "feed": "GN Geopolitics",
+      "score": 9.76,
+      "hits": [
+        "middle east",
+        "oil prices"
       ]
     },
     {
@@ -223,7 +270,7 @@
       "category": "BC",
       "section": "Local",
       "feed": "GN BC Election",
-      "score": 9.96,
+      "score": 9.38,
       "hits": [
         "vancouver",
         "eby",
@@ -231,73 +278,31 @@
       ]
     },
     {
-      "title": "Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle East Supply Risks",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGFnSW9ldDBzZkRIbHlHaFRKbWhTQTV5TEJaRTF3enBLN2dQWFFzenRPeXplZHRwUHlSRnk1UzlLM1lEWHlMeFNCQncyek9uU0RPcXJGUzFpekl0aThscjIwYnJ2OFBSYTl2YXNKNU93N2ZKZkZBYXBkTkFYNDl3T1hWcDZXNkJOdTgyTDRjYlBDbWlUS2tTUGNlZnRtUWdGZmNhczliTHZBTklrd3Nxdm1sZHhUOTRXRnR3cS1rUEVYeDZSWXg5b01qTERjMGhCUDRaRQ?oc=5",
-      "ts": "2026-12-18T11:32:00+00:00",
-      "category": "World",
-      "section": "World",
-      "feed": "GN Geopolitics",
-      "score": 9.81,
-      "hits": [
-        "middle east",
-        "oil prices"
-      ]
-    },
-    {
-      "title": "Anthropic rolls out voice dictation, live translation in Claude app (ANT)",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0d6UWFzOUFYNW9tWTFwaUluSkJoMXYxRXJqS3k2eGdrYy1yOVRORnZqZnY3M1p0UVFCdEhDRkNKNUlOaDlLaTBJN25DVzNhZVQ0VnRJT21handpUnE0dmZucE1od1VjOE5hcWluNW9uR2M4bVR6ZEpMdHNpZ2ZOQVpnd1RUdUh2SldBQmNyVTBRMUdEYXB1NkYyZ0xOTEdSajRLWkxDcw?oc=5",
-      "ts": "2026-12-18T11:50:01+00:00",
-      "category": "AI",
-      "section": "Tech",
-      "feed": "GN AI",
-      "score": 9.35,
-      "hits": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "title": "Moderna begins Phase 1 clinical trial of Ebola vaccine against strain behind DRC outbreak - ABC News",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHZVVU52ZV9BME5XeURYMmFnb0ZvWldaTFVwMWw5STBBRmx2MVVBVnpKZHk3WndvbUR5SEEtSkNMaE5naHE0c2pFaVMtdTU4NFo3N2ItR0FHUENZWE51M0RGT1R1QjNvSXBvbWRRWjhXdlBnRzJxZERFMFAyc1FmYlQ5WWxUOHdwNzhULTh4RG42TXpSMklHand2X196QdIBowFBVV95cUxPVXgzVUE1ZndSbTNFTTdHTXJvZkM0QnVHa2xMV1FJUzRsTkwtb0gyeXlyMjM2blVSXzVSaXNNb0x4RUZZWHBmM1ZxaTlFa0JZU0JLbVpJUTVMZ0lnd2NacnpDaDVJeGptTjNJZ3lTb3pzRjdscWw3UkpobHRXLTl0T1ZWaFgxb05HZHlvUDByamxmMEJfeGIzVVMyUzJ6RDkxalpN?oc=5",
-      "ts": "2026-12-16T13:47:14+00:00",
-      "category": "Pharmacy",
-      "section": "Health",
-      "feed": "GN BC Health",
-      "score": 9.15,
-      "hits": [
-        "vaccine",
-        "outbreak",
-        "ebola"
-      ]
-    },
-    {
-      "title": "U.S. could delay threatened auto tariffs if trade talks advance, ambassador says",
-      "source": "NetNewsLedger",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVptaGZZS1lmejczNWJxMlpLLUZnRXVkOFJ5cW42WVJtTzU1WE1DZUJITWphRGJmOGs3cUdFR1dkR2RhZGE0ZG80eERZWGRaRll6YU1aTUdjWWJTdjhlc1FqejhMVHJlN2tuR3o0YWJzXzNjRThDcGhhS1BTZzYwaEQ2b0NzLUsxbjJhS21QSWRfU01Ecm83S3R3aUVqS0c3a0k2Q0JGWTV0dC1uM1E1aWdJN0ZBOHVOazhSYg?oc=5",
-      "ts": "2026-12-18T10:36:42+00:00",
-      "category": "Money/Policy",
-      "section": "National",
-      "feed": "GN Tariffs & Trade",
-      "score": 8.67,
-      "hits": [
-        "trade",
-        "tariffs"
-      ]
-    },
-    {
-      "title": "Alberta gas prices lowest in Canada",
-      "source": "River Country | 94.9 FM",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNajFxSlVIQjJkc1A4bTJkdHltRkV3NElyYmhzZ3doT0djLVJzQ3RsTURxb3hkSUwyaTAtR01pT1N6Yy1BaEJ4ZVJrUXFvMnVEUWs1Rl9SMnVJaVFZU3FnMjh1UVgwRVNhSGtvV3NON0plMzdLU24xQ201WGFUQ1o4bw?oc=5",
-      "ts": "2026-12-18T11:00:41+00:00",
+      "title": "A Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 people",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/video-a-ukrainian-shelter-was-the-pulse-of-the-community-then-a-russian/",
+      "ts": "2026-12-18T18:25:44+00:00",
       "category": "National",
       "section": "National",
-      "feed": "GN Cost of Living",
-      "score": 7.73,
+      "feed": "Globe and Mail Canada",
+      "score": 7.3,
       "hits": [
-        "gas prices"
+        "strike"
+      ]
+    },
+    {
+      "title": "San Jose Sharks - Vancouver Canucks - Dec 19, 2026",
+      "source": "NHL.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0VPd21aWFZreVllWTdqUm9OLWstajQwdkJIdGF2VjBGNWh4Y2hkUmQwbzExbVlFU1o0c3loQ1JXMnVNd2JqYzMxdHNFR3RneFJ5bFhfUHdNeWdGNXpOajN5QkhYaG9qSEVhV2FyN3k?oc=5",
+      "ts": "2026-12-18T17:01:46+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 14.1,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "vancouver"
       ]
     },
     {
@@ -308,7 +313,7 @@
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 13.3,
+      "score": 12.76,
       "hits": [
         "canucks",
         "pettersson",
@@ -323,7 +328,7 @@
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 13.16,
+      "score": 12.54,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -331,75 +336,61 @@
       ]
     },
     {
-      "title": "Vancouver Canucks- Are there any positives they can take out of this season",
+      "title": "Blue Jays linked to three OF trade targets if they miss out on Randy Arozarena",
       "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNGI1YkkzdWNzRHdYRW1CRkFGdjhpcHplTi1oOG9GWGJ5dnYtSHdaeW1WTEsxQllPZ1FOdUE0QTd0c0tEYWdtVndIb1lrRmJPcGVxM01haWF6MGRPNS0wSEVSZXc2bnJnZENRRHBKaE9sVDZZZ2s0YXhOU3paTFVmd3o4ckpEc29GeG1jMEdYeVNsc2c?oc=5",
-      "ts": "2026-12-18T00:00:00+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 12.94,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Surrey Langley SkyTrain guideway tops 75%, road work next",
-      "source": "Railway Supply",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOV96ZUZPa2g1NmY1bXV6bXRzNnl2Nzk3QmZWVUlrX1k1WVFxS3ZaYkVfMzhzYjVtWEVKbXZKbll6am4yMC1fak92aEVBdXRyaDBjeHpnY3ZYME9iLUVDUlIzS2MyMEQ3aWNRMHV0ODN4SEM0RHZPanU4VUxtdVdzWF9YMEpsZXc2V3NZ?oc=5",
-      "ts": "2026-12-17T09:30:28+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "GN Langley",
-      "score": 11.9,
-      "hits": [
-        "langley",
-        "surrey",
-        "skytrain"
-      ]
-    },
-    {
-      "title": "Tesla Autopilot explained: features, limits and FSD",
-      "source": "NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXdNTzFjOTFqMFdhMExFLXRicnBZN05xd0J3MmlWeVNfSklrVjBMLXZFMS1QaVhTUlU2TDhvc3FMcUs4OUVTcG54Smp2Vzkzbm9SNEY0STlTWGd6UndYWXBaT1VFVFpnM1dQWkQxNW5vc3ZxeWxad1Vnb25fTHhiRQ?oc=5",
-      "ts": "2026-12-18T09:00:31+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.45,
-      "hits": [
-        "tesla",
-        "fsd"
-      ]
-    },
-    {
-      "title": "Tesla Santa Mode Goes Snowy in FSD v15.1.3: 0 Specs",
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYW0wb0hmR0dmVTFxNHJVaDJnSkN6S3R4MzZCd3lKcTNEdjRqempoWF9DQU1fNlowYjdpMjdyajZrVHZZNV9uaXhTcnlzQ0JoVy1tc184c3VfbmN0alhYLXVWQmYyVFlpeTg0SWdDMjJCakJCM0FuU3BCdmhSbmJxemlTcFFRa2dwQl8zWHcweUI?oc=5",
-      "ts": "2026-12-18T08:32:54+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.39,
-      "hits": [
-        "tesla",
-        "fsd"
-      ]
-    },
-    {
-      "title": "Blue Jays Veteran Chris Bassitt Sends Retirement Update Amid Lockout",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjVvY2hYODN1cDBGVGplQ3lDVXQyNFM1ai1uUUcwaHB3T2hBaXFCVWd1SEJEalVwZUVkaFhlLXhkZTJlRHFZcUpHQVZBMUpDZ09hS0tBM0gyaExhUWtZaGp4Z3l4WnJqUnhyN0RJYTNzUnpvX1NJQ0Y0azVORzBfS0NLdnFGdWU0ZjFRZUVoR1owTjZreGRhVExEMnh3bnBETklPRXR3NmZUS3VZTUR6YUtIcHZPS182RDB0eWVDQQ?oc=5",
-      "ts": "2026-12-18T11:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEtZalV3Y3lVTmQ3V1hSZ2NyUEZwX2hQRHpLMUhCWEUtSEZoYnR1UkVqSFAyZ04wcThKZElUSTZTZU5ZeC02U3RHblB0b0pOX09BcDR0UERlX3JLeV94OGJXNU90Nm1YWGRqMzFsYklud2hSaGVhWkFlWl9rdlBuM3VQUFN3bFFm?oc=5",
+      "ts": "2026-12-18T18:01:22+00:00",
       "category": "MLB",
       "section": "Teams",
       "feed": "GN Blue Jays",
-      "score": 11.3,
+      "score": 12.24,
       "hits": [
+        "trade",
         "blue jays",
         "jays"
+      ]
+    },
+    {
+      "title": "Tesla Model S and Model X to get FSD v15 before Christmas",
+      "source": "Drive Tesla Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12YmtJU0RVdWNIcmJXQm41cTJsRlJ0bVZMWVMySmE1SVkxNWJwNFVoM19JeHBOcHJmNmRjZDlVTmgyVzBUMG9CbnFnbzBZVXQwSEp1M2tFTkNxTWRFaHhOb0R6TGZDdnFBNWo2OHdCZTdpTkk4WFNaMWYyc0s1QQ?oc=5",
+      "ts": "2026-12-18T19:31:51+00:00",
+      "category": "Tesla/EV",
+      "section": "Tech",
+      "feed": "GN Tesla",
+      "score": 11.96,
+      "hits": [
+        "tesla",
+        "fsd"
+      ]
+    },
+    {
+      "title": "Blue Jays Announce Nine International Free Agent Signings",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV25iRml1MnZmR1hTbUgtN2dlWlRsUjQwTFU3VjJIMmZWV1Z6Y1BfY0FZcl9mektrXzRfRkZJVkw0d1o2aXBjSl9DUHdEa0lhWlk5MVRXMzdPT1QzTGR0MV9mX0h1WXVXUVJQSHlwS1hSYnF4cVVoVkZzVzZFS0ZkNEhiSERodE5vM1B2SlplUzFXM2p2b1pKWXBB?oc=5",
+      "ts": "2026-12-18T13:00:04+00:00",
+      "category": "MLB",
+      "section": "Teams",
+      "feed": "GN Blue Jays",
+      "score": 11.58,
+      "hits": [
+        "agent",
+        "blue jays",
+        "jays"
+      ]
+    },
+    {
+      "title": "Tesla adds snow to Santa Mode in Reality View for FSD v15.1.3",
+      "source": "Drive Tesla Canada",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90YjA4M3RMY0pTSGN5aW9WZW9ydzhYMFBseDZKY3VXQW44WUJZOXpKRjlPV2k0TDZXQVY1alhWS1F6ZUZTcVEtalFoWENmVFpCRDU4QUdoYU5SaW1MWDlnOVhuTjlSSGQzTzdOZDMwWkZPQWRscXhZ?oc=5",
+      "ts": "2026-12-18T16:17:47+00:00",
+      "category": "Tesla/EV",
+      "section": "Tech",
+      "feed": "GN Tesla",
+      "score": 11.5,
+      "hits": [
+        "tesla",
+        "fsd"
       ]
     }
   ],
@@ -408,22 +399,22 @@
     "Global News BC": "ok (10)",
     "Vancouver Is Awesome": "ok (20)",
     "Langley Advance Times": "ok (10)",
-    "GN Langley": "ok (43)",
-    "GN BC Hazards": "ok (49)",
+    "GN Langley": "ok (44)",
+    "GN BC Hazards": "ok (55)",
     "CBC Canada": "ok (20)",
     "CBC Politics": "ok (20)",
     "Globe and Mail Canada": "ok (100)",
     "CBC Business": "ok (20)",
     "Bank of Canada": "ok (10)",
     "GN Rates & Housing": "ok (100)",
-    "GN Tariffs & Trade": "ok (75)",
-    "GN Canada Post & Transport": "ok (18)",
-    "BBC World": "ok (22)",
+    "GN Tariffs & Trade": "ok (81)",
+    "GN Canada Post & Transport": "ok (20)",
+    "BBC World": "ok (21)",
     "CBC World": "ok (20)",
     "GN Geopolitics": "ok (100)",
-    "GN Pharmacy": "ok (82)",
-    "GN BC Health": "ok (33)",
-    "GN Health Policy": "ok (3)",
+    "GN Pharmacy": "ok (93)",
+    "GN BC Health": "ok (34)",
+    "GN Health Policy": "HTTP Error 429: Too Many Requests",
     "GN Canucks": "ok (100)",
     "ESPN NHL": "no element found: line 1, column 0",
     "GN Seahawks": "ok (100)",
@@ -435,10 +426,10 @@
     "GN Tesla": "ok (100)",
     "The Verge AI": "ok (10)",
     "GN AI": "ok (100)",
-    "GN Local Safety": "ok (53)",
-    "GN TransLink": "ok (27)",
+    "GN Local Safety": "ok (43)",
+    "GN TransLink": "ok (26)",
     "GN BC Election": "ok (100)",
-    "GN Cost of Living": "ok (44)",
+    "GN Cost of Living": "ok (57)",
     "GN Apple": "ok (100)",
     "GN AI Health": "ok (0)",
     "fantasy": "no roster on this runner: carried over 0 items from previous feed",
