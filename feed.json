@@ -1,11 +1,17 @@
 {
-  "generated": "2026-12-22T10:17:13+00:00",
-  "generated_local": "Tue Dec 22, 3:17 AM MST",
+  "generated": "2026-12-22T19:21:06+00:00",
+  "generated_local": "Tue Dec 22, 12:21 PM MST",
   "scores": [
     {
       "league": "NFL",
       "text": "SEA 25 @ PHI 17 F",
       "url": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+      "fav": true
+    },
+    {
+      "league": "NBA",
+      "text": "TOR @ WSH Tue 5:00 PM",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards",
       "fav": true
     },
     {
@@ -30,12 +36,6 @@
       "league": "NHL",
       "text": "STL @ TBL 5:00 PM",
       "url": "https://www.nhl.com/gamecenter/stl-vs-tbl/2026/12/22/2026020590",
-      "fav": false
-    },
-    {
-      "league": "MLB",
-      "text": "CLE @ CIN Thu 10:00 PM",
-      "url": "https://www.espn.com/mlb/game/_/gameId/401917876/guardians-reds",
       "fav": false
     }
   ],
@@ -75,53 +75,19 @@
     }
   ],
   "layout": "v2",
-  "must_know": [
-    {
-      "title": "Man injured after early morning shooting in Surrey, B.C.: police",
-      "source": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUVmcWpZblRHRy1CN3UwYkJTMFNwbnBIeHlRRkwyNUNjQ1gyWHhGTWIxUEVhbGRLUW1GVXg2a3dYUXN5STg4a3o4eDRzUkpGNEhJVFMxSk9Pd05aNVI1cEtqTjJnbTdmcUo2aDVlYlc4ZksxWk92ZjBXQWUxVk9UTnNMWkM5YmNKYzlV?oc=5",
-      "ts": "2026-12-21T16:29:14+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "GN Local Safety",
-      "score": 10.52,
-      "hits": [
-        "injured",
-        "b.c.",
-        "surrey"
-      ],
-      "sources": 10,
-      "severity": 2,
-      "reason": "multi-source + severity"
-    }
-  ],
+  "must_know": [],
   "fantasy_items": [],
   "fantasy_refreshed": "2026-10-06T01:25:07+00:00",
   "items": [
     {
-      "title": "Victory sees rebuilding Vancouver Canucks head into holidays on a high",
-      "source": "Vancouver Is Awesome",
-      "url": "https://www.vancouverisawesome.com/national-sports/victory-sees-rebuilding-vancouver-canucks-head-into-holidays-on-a-high-13159047",
-      "ts": "2026-12-22T10:00:06+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "Vancouver Is Awesome",
-      "score": 15.46,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Utah Mammoth at Vancouver Canucks - NHL Game Summary - Dec 21, 2026",
-      "source": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdllWTVVybUk4ZGlFNndkLW5naXVnbzFMVTExdXRhTlR2YnA0WUVEMEhJLXZ4VE9wYlkxSlNuMzg3aHZ0RktQVU1SSkNqcnZxUHRvU1QwOGVoNmszXzByR29ncWZmcXpjR2FjMjdGa1d6WmV1VjlfajczRDZjU0I5N01PRlJjUXBUelAyM1B1VGJESVl3TjlLU1RoVFB3WHlhS202c2JOZ3Z1SmplajZocVBfTU5WSjBfZUdpbHAxZzJJZUNiY21kMkdXNzhKZHZiM3ZYcW50TVA4Q1JRM1NNNnF5a0F4ZURrVWFnX0J3?oc=5",
-      "ts": "2026-12-22T05:44:06+00:00",
+      "title": "Watch NHL Mini: Utah Mammoth vs Vancouver Canucks",
+      "source": "Disney+",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0x2MW9IQjNCcURYRjcxNHg5OWxBSHMxV194TWtTUm9rODVwTktkNkNTd004b0ZnU2xGaWEtWnhwS3JISUEwRWlFNmt0QnMtY3NDYnBJYWxrMGFFN0VzNWJPdXNQd3dtNmdzTDFzX2ozR2tHd1Y1cXNORGo3QzdqT0VFZjdUNzdvOHhv?oc=5",
+      "ts": "2026-12-22T18:52:06+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 14.36,
+      "score": 14.93,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -137,11 +103,40 @@
       "category": "Tesla/EV",
       "section": "Tech",
       "feed": "GN Tesla",
-      "score": 13.46,
+      "score": 12.44,
       "hits": [
         "tesla",
         "fsd",
         "model y"
+      ]
+    },
+    {
+      "title": "Vancouver Giants ‘disappointed’ by Surrey arena cancellation",
+      "source": "Langley Advance Times",
+      "url": "https://langleyadvancetimes.com/2026/12/22/vancouver-giants-disappointed-by-surrey-arena-cancellation/",
+      "ts": "2026-12-22T15:29:39+00:00",
+      "category": "Local",
+      "section": "Local",
+      "feed": "Langley Advance Times",
+      "score": 11.95,
+      "hits": [
+        "vancouver",
+        "surrey"
+      ]
+    },
+    {
+      "title": "Today in Blue Jays History: Brandon Morrow Trade",
+      "source": "Bluebird Banter",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1c3Xzk1TGZmQWVtZmw2eTJjQnREb2Uxa0ozUlhFZlp5YUxIQ1VXamNEcXRMb1MwZ1VnUjBldWhIVVZucUVwdHQ5WkdoSWJMTnZkc1pYTkpCanZKd3BETnZmcVE2TDlZdTE4Ukptd1hfQkJCaTVKamlXak9Nd1NBOFZIS1BNSTJBU3V3TzRzcm5CS1lEVDBzNEFGVloxUnQwYzBR?oc=5",
+      "ts": "2026-12-22T15:27:07+00:00",
+      "category": "MLB",
+      "section": "Teams",
+      "feed": "GN Blue Jays",
+      "score": 11.94,
+      "hits": [
+        "trade",
+        "blue jays",
+        "jays"
       ]
     },
     {
@@ -152,7 +147,7 @@
       "category": "NBA",
       "section": "Teams",
       "feed": "GN Raptors",
-      "score": 12.6,
+      "score": 11.54,
       "hits": [
         "injury",
         "raptors",
@@ -160,18 +155,17 @@
       ]
     },
     {
-      "title": "Blue Jays Face $500 Million Insurance Dilemma as Star Infielder Risks Injury",
-      "source": "EssentiallySports",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbjE2RVo3cGN3S3RUakF5Mm5pd25XMnNMYklNX1k1T3FRVzE4aTNLMXRSdWhDekZmdlpaa21aTWpha21CdkNuT0ZIaXlsQTdvSzBOZzVRcW9yY2xtRjdnWFpmQ1hsYV9HVnJNUEF0SVFmam5FY3dZUXNQY2lIdWlQMHhaYTlhSFlOVjlPajV2LVl2U3lmbVltOEVFaTRLbEFlN1lzZzJHUUJnb19TM3FlT3YtNHpaNDdpUFdBOE9OaUVLdUNWTmVQZnA0S3RWLVRWS0FB?oc=5",
-      "ts": "2026-12-22T00:54:00+00:00",
-      "category": "MLB",
+      "title": "NFL Week 16 Christmas Day Picks: Rams at Seahawks",
+      "source": "CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV0RjeFBjeHBTZ0NQSFJvUDQzWW5uSkp2RUV6bFZ5S2VWZGhiRHdoMUxEOV9ocTlOOFVDYU03anJHb1VXREJsekZXdm41MHp0MDdUTkdWWHlDLWdkbkZTNFV6bXhxM2lBYnFUYVpkQXZXRzdadXNNdnRCMUhxdnZSQkFxNGsyR3ZpMGhCRWZ1bUpwV0xt?oc=5",
+      "ts": "2026-12-22T19:02:06+00:00",
+      "category": "Football",
       "section": "Teams",
-      "feed": "GN Blue Jays",
-      "score": 11.79,
+      "feed": "GN Seahawks",
+      "score": 10.45,
       "hits": [
-        "injury",
-        "blue jays",
-        "jays"
+        "seahawks",
+        "nfl"
       ]
     },
     {
@@ -182,7 +176,7 @@
       "category": "AI",
       "section": "Tech",
       "feed": "GN AI",
-      "score": 11.36,
+      "score": 10.22,
       "hits": [
         "openai",
         "anthropic",
@@ -190,17 +184,17 @@
       ]
     },
     {
-      "title": "Seahawks Injury Concerns vs Rams: Charbonnet, Lawrence, Okada and Jobe",
-      "source": "WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZEJ0bWhoQXp0Y1FkVlF4Q0xocldoX25HTTNwWEpkUnh1ZjVlOEJtWmVTREVMdDVxZG9XVEtIQW4wYmZGNWgya3RuZ3pZTUJUUndCOHhKTHRaaEk0eWdiMDdVeUJQdjRTQm4zUmZJX2tJc25pYkpUZGIyY1NibnJoRVVVTjlhU0EwVl80MGU5M2JpYjA1amkxSlJkcnItQzV4Vmd1MHFaRUxOdGJNM1hsaXN1T2FyNEY1R0llbEtVbjV6YTZ3ZW5fYkdnOU5zV2dIMExQMmUwN2xxSkE?oc=5",
-      "ts": "2026-12-22T06:19:00+00:00",
-      "category": "Football",
-      "section": "Teams",
-      "feed": "GN Seahawks",
-      "score": 10.93,
+      "title": "Public health in Canada.. warnings of declining mental health, the return of measles, and virus risks",
+      "source": "arabcanadanews.ca",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWM3SEJVSjRyakloYVdYVWdna2JTVDBldVdxR0dnVWphb0NhS3dIT21naTNBaGw3d3Q2dzdZc1RKZEQxaFd4ZzZfa2hfaTRxa0dXeWFXY2s4eDMwNU1JUGZUbEhaWEQ0UVRReEM1UkVWNzMwclVSWk02em5rbGhrYnEwUXA4b1dHWkpZQzR0NUx1Y2lrelNfYkhqVkU5Q25aVzQwV1B6MWlLbWZwZVdnTi1YUUFfdXRILTk5WnlHRVJ0X2VCWnVDUXZ4S2RCcm8?oc=5",
+      "ts": "2026-12-22T16:26:28+00:00",
+      "category": "Pharmacy",
+      "section": "Health",
+      "feed": "GN BC Health",
+      "score": 10.08,
       "hits": [
-        "injury",
-        "seahawks"
+        "measles",
+        "public health"
       ]
     },
     {
@@ -211,7 +205,7 @@
       "category": "CFL",
       "section": "Teams",
       "feed": "GN BC Lions",
-      "score": 10.62,
+      "score": 9.99,
       "hits": [
         "vancouver",
         "bc lions",
@@ -226,7 +220,7 @@
       "category": "World",
       "section": "World",
       "feed": "CBC World",
-      "score": 10.43,
+      "score": 9.86,
       "hits": [
         "vaccine",
         "outbreak",
@@ -234,83 +228,56 @@
       ]
     },
     {
-      "title": "Local non-profit builds radios for Congo amid Ebola virus outbreak",
-      "source": "CHCH",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTc1WHpiRlBJZVY3UjBmOVFhdWJxTEhPUkd3VTlkWmdaX2Z0QjFwZmtpSThiQU5sTmFGZVNpR2dkNDlYdXQwV1BBdktYMzJhRXkzN0dWUV9jYmRHS1g5RUtaRmgxbWZNUC1nQ216RnMwN3RVa3RrUWJYVFQyUm9JZVNHcGROTFlWUENRN1hJSGdZVmhkX2tseVhVNTJVcEE?oc=5",
-      "ts": "2026-12-22T00:44:26+00:00",
-      "category": "Pharmacy",
-      "section": "Health",
-      "feed": "GN BC Health",
-      "score": 9.27,
+      "title": "Atmospheric river causes 'significant' slope erosion in Whistler, B.C.",
+      "source": "CBC BC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/fitzsimmons-creek-slope-instability-whistler-storm-9.7471918?cmp=rss",
+      "ts": "2026-12-22T18:12:30+00:00",
+      "category": "BC",
+      "section": "Local",
+      "feed": "CBC BC",
+      "score": 9.83,
       "hits": [
-        "outbreak",
-        "ebola"
+        "b.c.",
+        "atmospheric river"
       ]
     },
     {
-      "title": "Trump's threatened Canadian auto tariffs, Capital One to buy Cars.com, Misleading Tesla's Autopilot filling",
-      "source": "CBT News",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NQUtSeVc4alZQdDdxNlFyM2J5LVA4SG9TQnNGSkdFYXY4RUw1dDd5c0h4Tkl4MzEwMTFZejNLU1VSS0kxdE9jZ3NvNHgwVVBMR1BBX0pPYjJtZnFqNDE4S05XU1BPS2hZNUI2WkF5d3lqVUk?oc=5",
-      "ts": "2026-12-21T15:00:49+00:00",
+      "title": "Carney says Canada-U.S. trade deal is 'almost there' as Trump's 50% auto tariff threatens 27,000 Canadian jobs",
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVRuYl9sUmRTc2dEcHhVMkNkbkVqRkFNWTFiY21NZ3AyclRtWVFIMGJZck9FdXJIZHBRNWRuY2pfbGJTOVBtX3JFQWVUQWVXM2pzbG5kUUhzMHV0bUU4bUVzblE2UUtyZkVRSGUzOE5iT1dfU0M5dUNrLUU3Y08yVQ?oc=5",
+      "ts": "2026-12-22T11:30:00+00:00",
       "category": "Money/Policy",
       "section": "National",
       "feed": "GN Tariffs & Trade",
-      "score": 8.9,
+      "score": 9.46,
       "hits": [
-        "tesla",
-        "tariffs"
+        "trade",
+        "tariff",
+        "carney"
       ]
     },
     {
-      "title": "Could the upcoming king tide cause holiday havoc for Metro Vancouver travellers?",
-      "source": "Vancouver Is Awesome",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzYyWl9VakxNRzEwWVhhOXJfTGh3cWZMYU83ei0wNGRfVlJ4OGhKNUJDNEU0MHktaUgtZGVTeUhzMXdadmpmdF94dEhzck9SdHJXbjJqc1JRdXBMZzFEQ0VncWxJMzdtdmVqLTFYcVRrU0R4Ty0xQklqdjNjVEh5RWVjT2JPNlpRZlhHcFZ0NHItdkU3MjIxbHM4Z2hQRDg?oc=5",
-      "ts": "2026-12-22T07:41:23+00:00",
-      "category": "BC",
-      "section": "Local",
-      "feed": "GN BC Hazards",
-      "score": 8.62,
-      "hits": [
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Cheapest gas prices for holiday travel in Dayton",
-      "source": "Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWFNR1laYXE1d0NNQ0p6OENsYjZmUmh1clZzWEdlejBZMkxyQ25wbjFnYmhUaDV5VWVoS29mQUYzSTk5T3V6a2VIT0ctQkpIRWU2ekdSaWFDeUxnTFBSZUd6MUpRME9FczNzRDVfQ2NCcW5XZzktSXpNci11TW1TWlJNZmRETlFtSFI0U3Znc05pQl9sMmpWc0ozZzhsV2JyQkE?oc=5",
-      "ts": "2026-12-22T09:26:00+00:00",
+      "title": "Top doctor Joss Reimer mulls measles, mental health, toxic drugs and climate change heading into 2027",
+      "source": "CBC Canada",
+      "url": "https://www.cbc.ca/news/canada/manitoba/chief-public-health-officer-joss-reimer-measles-mental-health-2027-9.7471586?cmp=rss",
+      "ts": "2026-12-22T16:57:08+00:00",
       "category": "National",
       "section": "National",
-      "feed": "GN Cost of Living",
-      "score": 7.87,
+      "feed": "CBC Canada",
+      "score": 8.65,
       "hits": [
-        "gas prices"
+        "measles"
       ]
     },
     {
-      "title": "Rossi registers two points, Vancouver Canucks beat Utah Mammoth 5-1",
-      "source": "Vancouver Is Awesome",
-      "url": "https://www.vancouverisawesome.com/national-sports/rossi-registers-two-points-vancouver-canucks-beat-utah-mammoth-5-1-13158941",
-      "ts": "2026-12-22T04:52:48+00:00",
-      "category": "Local",
-      "section": "Local",
-      "feed": "Vancouver Is Awesome",
-      "score": 14.75,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Utah Mammoth 1 - Vancouver Canucks 5: Final score, results, recap, box score, stats",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90SEFINUxIcTNlcFBJWlBzaW5VTEZnbzhiaTQ0Y3p3TDMyWFpMV1h4bV9FMkVLanBoM2U3aGdyQkJJYmowa2JGZTQ1Z3gwUlBVR3hPQU5EU0xBUUM5UWYzV0g2VWdDUjBqdm5CZlVFcVpxeFFTeGVrQkpLVQ?oc=5",
-      "ts": "2026-12-22T09:08:25+00:00",
+      "title": "Ten Vancouver Canucks observations: The Kirill Kudryavtsev breakout, Ty Mueller’s defence, more",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUVxM3BPbWlfU2J0VUZfaWthUDdUblRTY2xFcWFya1RodE5CV09nYTNaRG0wR0hfOUZ0TzR4T1czNlo0bE44ekRqUnFpQ0E1a2p1RG91TkpXc29JSlpnTXgwVVhkSmpYUzQ0alA2NFZ3b0p6ejRHWTVTbXM5WFg5MEo1Ukwwc1NPY1VONUl5blZ0YTE5WWVyNVo2ZTRxYlhVVjNhcVB2V3U3SHZpVVdhRUdhOA?oc=5",
+      "ts": "2026-12-22T16:21:57+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 14.33,
+      "score": 14.07,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -318,29 +285,29 @@
       ]
     },
     {
-      "title": "Utah Mammoth's Six-Game Point Streak Crumbles As Vancouver Canucks Deliver A 5-1 Reality Check",
-      "source": "NDTV Sports",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZGNMNkUxRXhOaV95MjhjWGN6cXhnU0lLSnJMWDVwSkNIWDE3Slc1YUJ1dmw1WWE4S0VuYkFDbmp0SmZEeHpnVTRoUklzNFNMMzdvNmVOOFRKY1N3VUIwVmVVVkpNSHFrRTZpWXM1M0p0U1RCN1RQME1oamlCU2FMVFhmNlEteklNMkdhbHBCNUFDbVlVRi1QejVtY3FLeE9zT2NFaURuZFhnOWtLLTFHUERpMzJKYkJna29Rdnc5aExVQWFfOEduOUxDbE9hZw?oc=5",
-      "ts": "2026-12-22T05:46:27+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 13.86,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Utah Mammoth suffer humbling loss to Vancouver Canucks after ‘unacceptable performance’",
-      "source": "KSL Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0RkelBLdE1HZ29nWXZnWWxfQjJmd1o1bDRlT21MZWNsMENmSUdxTjJHUEpYQ05LWVAxYWpXT1BPd1VTSkZOV1otSkp2QVQxNTA1VXI3YWtfNkMzZjhYcXJmX1JFRjBLMFJHeHhleURtbnoybWwwZExReVE3TFRDRXVyWTN4MjF0UkdzOHBULTdtYlcyeXdZ?oc=5",
-      "ts": "2026-12-22T05:34:43+00:00",
+      "title": "Victory sees rebuilding Vancouver Canucks head into holidays on a high",
+      "source": "CTV News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2N1WEU0RV9VWGNlTmhma21QMHh1YVpyRkZTUjFXa2tYby1IQlRnX0RCd3JRdExaZk5mdjI2U2x0Qm5DaFY5aUs0czhhTXh4SkJXdkxEMUNiNmRuRDRFcjVZNkJIZFc2eThpQkxvdjB2WHRJSWVjaWxKeFBwYXQtOXNhTGNETVlHS1JxaUFhS0l6dHAyYjdMa2dYUWF3U2tYeGttbmNWTXFPejZPcnRzWUZn?oc=5",
+      "ts": "2026-12-22T14:40:51+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
       "score": 13.84,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "vancouver"
+      ]
+    },
+    {
+      "title": "Vancouver Canucks on the Radar: Week of December 22 – Veterans and Strong Culture",
+      "source": "Last Word On Sports",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtcjltMHpibEFxYm5oWEpOT0M0eFB6bDBPQ2NMYXNWVDZreUdNUVV4TDF6VHVqQ3VLMlIyajhPcUlCdUFEZGwtTkVMUHd3UHZ6cms3TTl6cDdEMDVId3QycGp3eFVpbmFiamE1Rno0U3oza01rOFhkbnE3RkhWT1E?oc=5",
+      "ts": "2026-12-22T13:10:31+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 13.65,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -355,11 +322,25 @@
       "category": "Tesla/EV",
       "section": "Tech",
       "feed": "GN Tesla",
-      "score": 13.17,
+      "score": 12.24,
       "hits": [
         "tesla",
         "fsd",
         "grok"
+      ]
+    },
+    {
+      "title": "Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’",
+      "source": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZU1idEF1Z2d2T3AyU3RXSnBJWjFoRDV5a2RxNEdINUtVc0FzWUVqMkFVd2xlMU5PdHI0Z2tJVHROSVIycTM2MzhOR0lnUHpyS0FlSUItcl96aHcwWFFZT0pSVEhrcTZrS3ZIWERLMEQyQ0RNdUVuZExSWUpRNTFuOWpWR25fNmxjSUViSlFCeEstRHo1UGR1ODBjZDI2Z3FzSzE3RTVhcWd3ME82ZUtQUV9HcDlVdDhqZ1lGV3d3eF92QWRmdFpGODRfZi00VHhESjV2dGFyUmg?oc=5",
+      "ts": "2026-12-22T17:46:35+00:00",
+      "category": "Tesla/EV",
+      "section": "Tech",
+      "feed": "GN Tesla",
+      "score": 11.76,
+      "hits": [
+        "tesla",
+        "fsd"
       ]
     },
     {
@@ -370,7 +351,7 @@
       "category": "Tesla/EV",
       "section": "Tech",
       "feed": "GN Tesla",
-      "score": 12.35,
+      "score": 11.66,
       "hits": [
         "tesla",
         "fsd",
@@ -378,57 +359,57 @@
       ]
     },
     {
-      "title": "Tesla FSD Arrives in Switzerland as Assisted Driving, CHF 99/Month",
-      "source": "ShiftDelete.Net",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55R0I0dXEwTElLSWxnYWdDeGpRR1ZQRTJvOGlCc0xEX293XzNkZlUzLTY2XzhwLTYwSTBONjdtajZLS2sxSVQ2LUtQZFhHUnlEbXB4S01KQUN4TXFlUTF2SXl1ZzRWNUI1REp4N1FkU0EyQ3h5R0FEMXdNV1A?oc=5",
-      "ts": "2026-12-22T08:01:00+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.67,
+      "title": "Toronto Blue Jays: A Name to Watch For Jays in MLB Draft",
+      "source": "roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGg4T0NoN2U4Ml9uczN6YU9XMlpKLVhSUm5ZUlJnT1kzcGRGMkJtMFBBaEFLWVpRSWRZT0VHWWR2QzJrUmhmc1NrVGdCOFVwcE5EdVdoUjdTbGtzYTFoeEFOSVNMOEVTRzV1bUtxckg1ckpGd1hPRTdXNE5hTVlUS3JuQ0pmYzZKeHgyVG5RalFqYUZQQUNpRDlYTC1pUHNfMk5oYg?oc=5",
+      "ts": "2026-12-22T19:03:10+00:00",
+      "category": "MLB",
+      "section": "Teams",
+      "feed": "GN Blue Jays",
+      "score": 11.45,
       "hits": [
-        "tesla",
-        "fsd"
+        "blue jays",
+        "jays"
       ]
     }
   ],
   "_status": {
-    "CBC BC": "ok (20)",
+    "CBC BC": "ok (19)",
     "Global News BC": "ok (10)",
     "Vancouver Is Awesome": "ok (20)",
     "Langley Advance Times": "ok (10)",
-    "GN Langley": "ok (25)",
-    "GN BC Hazards": "ok (19)",
+    "GN Langley": "ok (31)",
+    "GN BC Hazards": "ok (29)",
     "CBC Canada": "ok (20)",
     "CBC Politics": "ok (20)",
     "Globe and Mail Canada": "ok (100)",
     "CBC Business": "ok (20)",
     "Bank of Canada": "ok (10)",
-    "GN Rates & Housing": "ok (67)",
-    "GN Tariffs & Trade": "ok (47)",
-    "GN Canada Post & Transport": "ok (21)",
+    "GN Rates & Housing": "ok (100)",
+    "GN Tariffs & Trade": "ok (59)",
+    "GN Canada Post & Transport": "ok (27)",
     "BBC World": "ok (28)",
     "CBC World": "ok (20)",
-    "GN Geopolitics": "ok (100)",
+    "GN Geopolitics": "HTTP Error 429: Too Many Requests",
     "GN Pharmacy": "ok (100)",
-    "GN BC Health": "ok (23)",
-    "GN Health Policy": "ok (1)",
+    "GN BC Health": "ok (9)",
+    "GN Health Policy": "ok (0)",
     "GN Canucks": "ok (100)",
     "ESPN NHL": "no element found: line 1, column 0",
     "GN Seahawks": "ok (100)",
     "ESPN NFL": "no element found: line 1, column 0",
-    "GN BC Lions": "ok (43)",
+    "GN BC Lions": "ok (50)",
     "GN Blue Jays": "ok (100)",
     "GN Raptors": "ok (100)",
     "Electrek Tesla": "ok (150)",
-    "GN Tesla": "ok (78)",
+    "GN Tesla": "ok (92)",
     "The Verge AI": "ok (10)",
     "GN AI": "ok (100)",
-    "GN Local Safety": "ok (31)",
-    "GN TransLink": "ok (8)",
+    "GN Local Safety": "HTTP Error 429: Too Many Requests",
+    "GN TransLink": "ok (10)",
     "GN BC Election": "ok (100)",
-    "GN Cost of Living": "ok (60)",
-    "GN Apple": "ok (100)",
+    "GN Cost of Living": "HTTP Error 429: Too Many Requests",
+    "GN Apple": "HTTP Error 429: Too Many Requests",
     "GN AI Health": "ok (0)",
     "fantasy": "no roster on this runner: carried over 0 items from previous feed",
     "NHL scores": "ok",
