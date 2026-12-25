@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T01:20:52+00:00",
-  "generated_local": "Thu Dec 24, 6:20 PM MST",
+  "generated": "2026-12-25T10:37:50+00:00",
+  "generated_local": "Fri Dec 25, 3:37 AM MST",
   "scores": [
     {
       "league": "NFL",
@@ -28,8 +28,8 @@
     },
     {
       "league": "NFL",
-      "text": "HOU 0 @ PHI 0 12:00 - 1st",
-      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",
+      "text": "HOU 17 @ PHI 13 F",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
       "fav": false
     },
     {
@@ -50,7 +50,7 @@
       "league": "NFL",
       "team": "Seahawks",
       "last": "W 25-17 @ PHI",
-      "next": "vs LAR Fri 6:15 PM",
+      "next": "vs LAR Today 6:15 PM",
       "record": "9-5"
     },
     {
@@ -84,24 +84,10 @@
       "category": "National",
       "section": "National",
       "feed": "GN Cost of Living",
-      "score": 5.92,
+      "score": 4.74,
       "hits": [],
-      "sources": 17,
+      "sources": 15,
       "severity": 5,
-      "reason": "multi-source + severity"
-    },
-    {
-      "title": "Why talk of US military action against Cuba is growing",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "ts": "2026-12-24T19:30:36+00:00",
-      "category": "World",
-      "section": "World",
-      "feed": "BBC World",
-      "score": 4.69,
-      "hits": [],
-      "sources": 8,
-      "severity": 3.5,
       "reason": "multi-source + severity"
     }
   ],
@@ -109,14 +95,14 @@
   "fantasy_refreshed": "2026-10-06T01:25:07+00:00",
   "items": [
     {
-      "title": "Vancouver Canucks @ Calgary Flames: Live game updates, stats, play-by-play",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3RFRJam8xYkdDX2JiLWVqakZEOHNLVEhiRDVqY1VOMjkyU2ZfZTBvM3V0MDFYRDlQclFIekdCYkpKYWlLTkZrTmRkOXpBX0dEOXZ3U01fVGpMSDZJTDBHVEM4VVpwM0hSMXBXdEdWVUNLV1hvZnJsSVA2Nk5oUQ?oc=5",
-      "ts": "2026-12-25T00:16:29+00:00",
+      "title": "Watch Calgary Flames vs Vancouver Canucks",
+      "source": "Fubo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6aE9iLTAzblhjbDNYZHhPSF9tR1MyWGxucDdFbUgyQTdoX3pEVHhrdFFFVGJtanFVLXVuY2JyMXU5Tlk3RWpLcExhM2lhWE9vTlMtOGthc3NoR2pXRXgyVWVYeklJdXFHcXp5N3ZBQUtEZXM2blZaaWxYLUw?oc=5",
+      "ts": "2026-12-25T09:40:43+00:00",
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 14.34,
+      "score": 14.36,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -131,7 +117,7 @@
       "category": "Pharmacy",
       "section": "Health",
       "feed": "GN BC Health",
-      "score": 13.96,
+      "score": 12.92,
       "hits": [
         "outbreak",
         "measles",
@@ -146,7 +132,7 @@
       "category": "Football",
       "section": "Teams",
       "feed": "GN Seahawks",
-      "score": 13.0,
+      "score": 11.95,
       "hits": [
         "injury",
         "seahawks",
@@ -154,16 +140,47 @@
       ]
     },
     {
-      "title": "[Advertising feature] LIVE HERE, SHOP HERE: Langley’s global goodies offer welcome change during holidays",
-      "source": "Langley Advance Times",
-      "url": "https://langleyadvancetimes.com/2026/12/24/advertising-feature-live-here-shop-here-langleys-global-goodies-offer-welcome-change-during-holidays/",
-      "ts": "2026-12-24T22:00:00+00:00",
+      "title": "Proposed West Coast pipeline could cut new path through Surrey, Langley, B.C.",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdTdqVXFfVTNWNmc1YV9iVnZlSHpSdmVwTEJ5aHd0aEhSTl9yWWRWZ1l0VXozaFUtMjlKMU4zdHhmdnloaEhhdEY2Q2wwaHlFOUJtZElCYmUyWDZzbk1MU1R5S2pnN1BaN0M5MWJnTncxZVd0bEp3RUlISTlFMV9jRWhsVk1YTTFsb1F5V1dQcG5GSHNNa3c?oc=5",
+      "ts": "2026-12-23T13:06:11+00:00",
       "category": "Local",
       "section": "Local",
-      "feed": "Langley Advance Times",
-      "score": 12.02,
+      "feed": "GN Langley",
+      "score": 11.69,
       "hits": [
-        "langley"
+        "b.c.",
+        "langley",
+        "surrey"
+      ]
+    },
+    {
+      "title": "Tesla wants FSD parking to be a point-and-tap affair",
+      "source": "Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1aSHdPaTdxY29nUHVXLXdrcWI5N01aWV91TnhacU93YUQxSkN1eXo0dU9EX0NEN3g4SzVnbW9sa2pCZw?oc=5",
+      "ts": "2026-12-25T07:31:57+00:00",
+      "category": "Tesla/EV",
+      "section": "Tech",
+      "feed": "GN Tesla",
+      "score": 11.55,
+      "hits": [
+        "tesla",
+        "fsd"
+      ]
+    },
+    {
+      "title": "Raptors in the Market for Two All-Stars Before NBA Trade Deadline",
+      "source": "roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkpnV2JUZGFqX2FXbWxidTZCSGllS2NfcEVmSjhBRHkzZnlXOEowSVFvX0huekhERWsyMGNyc20tWlN2ekVuTDAwN2ZULXQ4WVF0Qzl5Tk92OFY4UjR4UXl6eEtyOURJdFZnLWpSOVc2VmFZbUJnNVkzSGNrUXo0MmtRSUNMa3ZUTUJvT3ZyOEtWX214cDhjMWRUMURMZDF3S3NfSWtDcEV2anR1S3Fwcw?oc=5",
+      "ts": "2026-12-25T04:17:14+00:00",
+      "category": "NBA",
+      "section": "Teams",
+      "feed": "GN Raptors",
+      "score": 11.13,
+      "hits": [
+        "trade",
+        "raptors",
+        "trade deadline"
       ]
     },
     {
@@ -174,7 +191,7 @@
       "category": "MLB",
       "section": "Teams",
       "feed": "GN Blue Jays",
-      "score": 12.0,
+      "score": 10.95,
       "hits": [
         "trade",
         "blue jays",
@@ -182,43 +199,14 @@
       ]
     },
     {
-      "title": "Tesla FSD 15.2 may add manual parking choice",
-      "source": "NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdWJFLWtMcGE3OXdvekRtTHF2V3R4NjRvS21uc2plOXpSbGlESWVBVW9maE82bGtUWHpJcVNZbC1JNDJEWEh1VkMyaXliaWlMQmNib053dlRzNDNHdzVtVUQ0bWlpTjQ3X3B4OHpMYlFUaFBXS1AzLWxyMU9GY0p3emtB?oc=5",
-      "ts": "2026-12-25T00:27:42+00:00",
-      "category": "Tesla/EV",
-      "section": "Tech",
-      "feed": "GN Tesla",
-      "score": 11.87,
-      "hits": [
-        "tesla",
-        "fsd"
-      ]
-    },
-    {
-      "title": "Raptors Have an Intriguing Andrew Nembhard Option Ahead of Trade Deadline",
-      "source": "roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaldGNXQ4aFowazFtSlF6aDczMmd0ekV0WlYxU0xpOUtPSkZaRUwyTWJtLWVRR3QtVHJVdzhBU29EU29CZDRQdEh4cW9xSXVZc0g2QjVSbGVURVAteGRsWTBPU2cwdnhPTVBmUm5xeWVQeC14UUxuWFVtOXVYSmhKS0Zwd1pFd1NrUEVaMklwRHVDdV9EVUhEU21QVE00b1Z4UWRJcEpCa01KQnNLVVh5WkNkcVZBVkZzcWY0N0lCMA?oc=5",
-      "ts": "2026-12-24T18:42:36+00:00",
-      "category": "NBA",
-      "section": "Teams",
-      "feed": "GN Raptors",
-      "score": 11.1,
-      "hits": [
-        "trade",
-        "raptors",
-        "trade deadline"
-      ]
-    },
-    {
-      "title": "Andrej Karpathy Muted on First Day at OpenAI? Anthropic Bans Team from Open Research Exposed",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lSmlhcldscHRrN3VyaFMwaFVCLWM2c3hnVGh0Ul9wZmxkbnFwU3hFYkhYNUZnZUU4SHkxam1mSy1vSGZLb3pEcWxnM18wQ05fVi13?oc=5",
-      "ts": "2026-12-25T00:43:33+00:00",
+      "title": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
+      "source": "Invezz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1kyNC1JNUJ0eXdBVXFfUHJLRVlCZy00ZF95MXJ0VXFlYk9xOTRHNjdUbnQ2dnZmLXlaaDQzdldoa1pwY05EQ1o3YlR3ZTJaWlFzRG5nNlczTHl4UmJNR2kyZGVRX1pwTjk2WXdfaG11VEJaWjFiVk9zako0ejB1ZkNrVm1NOEQwaGo4cTVwS0h3OW5xdGtiS1diY3RkX2c5ZVo0eVhBYXBOb3M5T2xFVFBqMjE?oc=5",
+      "ts": "2026-12-25T10:36:28+00:00",
       "category": "AI",
       "section": "Tech",
       "feed": "GN AI",
-      "score": 9.41,
+      "score": 9.5,
       "hits": [
         "openai",
         "anthropic"
@@ -232,7 +220,7 @@
       "category": "BC",
       "section": "Local",
       "feed": "GN BC Hazards",
-      "score": 9.3,
+      "score": 8.46,
       "hits": [
         "british columbia",
         "bc ferries"
@@ -242,11 +230,11 @@
       "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East",
       "source": "Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5",
-      "ts": "2026-12-24T19:08:00+00:00",
+      "ts": "2026-12-24T19:55:00+00:00",
       "category": "World",
       "section": "World",
       "feed": "GN Geopolitics",
-      "score": 9.15,
+      "score": 8.27,
       "hits": [
         "middle east",
         "oil prices"
@@ -254,13 +242,13 @@
     },
     {
       "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
-      "source": "Forex Factory",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWdIRTh2elV4b191aVhuSjluaTVVVjVtWHlHV0Zha2ttQjlFckw4cS0yMVJxY2xpMFl0S0x0ZnZUS2VhSnY0Sl9QWVNHaVNtVnhJQk9PSUNDVXVJOXlsNEdNdTdQNTBaZEowZDZFUU04ZUVxVnNsLUVnVVQ1aE9iRFhFZTktamtxaVdmbzFn0gGTAUFVX3lxTE5FYlQwb3B2UUhnaGJJcE52YldvbEIycmZTcTVVV3NBeDFxMWxNUDVQdDRydXVZTlN5alJEcmhEM0lQQk5FNW9sWllPcXJkZ3ZFemphR3ZrZ2tTZWp2dkROWU1yd3VwSUdtRXgzaGlFb1ZQRmFaMmFWWlE1Z0laUm5SUXhPMkxuSnVvYS1RRmdnYXlJSQ?oc=5",
-      "ts": "2026-12-24T03:45:00+00:00",
+      "source": "The Lufkin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYnRlaW5vSTFrVnQ5Vk14SHI3VXJ5cWgwUDE1ZUwzSUZlRDU1VWNWSHdYSHhLQlg3alAtLXU2WGRUVkI1Yk9jckNhcUg4OV9vZWJ4VTE2aHZ3bTY0Mm91bFYzTDhzNFBvRTZwUDlQTTE1NERJYUZ2THA4NFYwTWlicWVRNFc0dF9FMkJ4NGNJejVGeHBDMHB2eklvLVpfQ2tKLXRudXpXekxKeGdZc281bWp5R3B3QnlsSjd2ZEFoaC1qTldobHd4a2QzZEszMWhPSDN1M1RVMTZFVXNkdXhrY2Rfc0dVUFF2dGVvTXM3eUtMcjRxLWJaZjlPTTJJeE5iSlJRbEJoRVZ3MHFGUk9COVR6Q25uVjg?oc=5",
+      "ts": "2026-12-23T20:28:52+00:00",
       "category": "Money/Policy",
       "section": "National",
       "feed": "GN Rates & Housing",
-      "score": 8.74,
+      "score": 7.92,
       "hits": [
         "interest rate",
         "bank of canada"
@@ -274,23 +262,39 @@
       "category": "National",
       "section": "National",
       "feed": "GN Cost of Living",
-      "score": 8.24,
+      "score": 7.87,
       "hits": [
         "bank of canada",
         "gas prices"
       ]
     },
     {
-      "title": "DAZN Weighs Sale as CFL Broadcast Partnership Faces Uncertainty",
-      "source": "cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5meUxaU192ZU1laVRRR1ljWHFPeEI1elhIcy1yalFpNFJwYmx3azhMWlRuOVNwaTZCdzM4aFV6WVcyaWtXVEQxUnZQVHAtdmh4RDhmc1pndWR6U3hMLWJrNnpfOGFKUVhT?oc=5",
-      "ts": "2026-12-24T22:26:00+00:00",
+      "title": "Former CFL star Alex Singleton undergoes ankle surgery, likely out until NFL playoffs",
+      "source": "3DownNation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNjFiNXZDXzlFdFFFSllBc3BZTWwwQXhDMXNGYWRMZGxHM2tZbkRyVldlREhKa0p2MjUzRHA0c05sVVFyci1qemRXaGw3YzJUSEFJdnBIS1JnT2NHY1ltQ3otdTNNMFNjQ0t4VTNnTkJLemtsZnNxQ0VnS2JFNHBEUEJZV2NiQXhhWVFhdjBSa2wwSWR0TWstVmJFOWpnR2xYZ09Bc0Iycm1JNG5uLW92Tll0UmtBWGNSOEh0eg?oc=5",
+      "ts": "2026-12-25T04:36:03+00:00",
       "category": "CFL",
       "section": "Teams",
       "feed": "GN BC Lions",
-      "score": 7.08,
+      "score": 7.17,
       "hits": [
-        "cfl"
+        "cfl",
+        "nfl"
+      ]
+    },
+    {
+      "title": "Ty Mueller - Vancouver Canucks | Sports",
+      "source": "The Daily Tribunal",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KU1VPOFlDWmlyX0hlNEpIWi1mV1E0X0JfZnFjRFgzbXVzdlg3RlE3a2Q0NFBYTXA1UWR5ZDI4MEEyWFFlVHFiZVp2aktUZktKTTVfWk0xU182MzdsUUxj?oc=5",
+      "ts": "2026-12-25T03:54:54+00:00",
+      "category": "Hockey",
+      "section": "Teams",
+      "feed": "GN Canucks",
+      "score": 13.59,
+      "hits": [
+        "canucks",
+        "vancouver canucks",
+        "vancouver"
       ]
     },
     {
@@ -301,22 +305,7 @@
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 13.86,
-      "hits": [
-        "canucks",
-        "vancouver canucks",
-        "vancouver"
-      ]
-    },
-    {
-      "title": "Watch Vancouver Canucks at Seattle Kraken",
-      "source": "Fubo",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xOERsbTJxV1VDZ0h3YU1aX085ZDd6QnFqMlFwS2p5MGVQRmJwdXlJdGJUenhaSVZRSUNad3pERTFmRXlzUTJTcnFKVjNHRktGa3dxLUR2cjRiUGpFYUYw?oc=5",
-      "ts": "2026-12-24T20:26:52+00:00",
-      "category": "Hockey",
-      "section": "Teams",
-      "feed": "GN Canucks",
-      "score": 13.81,
+      "score": 12.85,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -331,7 +320,7 @@
       "category": "Hockey",
       "section": "Teams",
       "feed": "GN Canucks",
-      "score": 12.89,
+      "score": 12.18,
       "hits": [
         "canucks",
         "vancouver canucks",
@@ -339,62 +328,59 @@
       ]
     },
     {
-      "title": "Desperate Rams Set to Strike Injured Seahawks",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2N2SFBlYkI5QXIzTmwySFgtc0o0bTNIalFLaTZxazJRVGJ6ZWNtSzdETE1zMi1MSjlPaWdpa1lEbWZOOVFWdENLNTMtdk51dDgyNHlxejlpdVdTRWF6WHJhUmRFeGphUXFLRExxSWR1SjM0cFJCdHF0SmQ0OEVsSU5HXzJwbFlUbkYydU8zVHFtUQ?oc=5",
-      "ts": "2026-12-24T19:34:24+00:00",
+      "title": "Rams-Seahawks injury report: 2 starters ruled out for each team",
+      "source": "Merced Sun-Star",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HdmNwNXR1dlFPYm9EZjRsRXdvQWZGVENKMks1UXBVOXZQcTg0OWVrSDJTRF9nYXc3UDBHaUtRNVpLYl9PM0lnYXpEOHk1bU5OR3lqSlFFZWRreTNjbUtXcnlDRDhfYmlxYkE?oc=5",
+      "ts": "2026-12-24T21:12:00+00:00",
       "category": "Football",
       "section": "Teams",
       "feed": "GN Seahawks",
-      "score": 12.2,
+      "score": 11.88,
       "hits": [
-        "injured",
+        "injury",
         "seahawks",
-        "strike"
+        "ruled out"
       ]
     },
     {
-      "title": "Proposed West Coast pipeline could cut new path through Surrey, Langley, B.C.",
-      "source": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdTdqVXFfVTNWNmc1YV9iVnZlSHpSdmVwTEJ5aHd0aEhSTl9yWWRWZ1l0VXozaFUtMjlKMU4zdHhmdnloaEhhdEY2Q2wwaHlFOUJtZElCYmUyWDZzbk1MU1R5S2pnN1BaN0M5MWJnTncxZVd0bEp3RUlISTlFMV9jRWhsVk1YTTFsb1F5V1dQcG5GSHNNa3c?oc=5",
-      "ts": "2026-12-23T13:06:11+00:00",
+      "title": "VIDEO: Fort Langley Polar Bear Swim celebrates 13th year",
+      "source": "Langley Advance Times",
+      "url": "https://langleyadvancetimes.com/2026/12/24/fort-langley-polar-bear-swim-celebrates-13th-year/",
+      "ts": "2026-12-25T03:00:00+00:00",
       "category": "Local",
       "section": "Local",
-      "feed": "GN Langley",
-      "score": 11.99,
+      "feed": "Langley Advance Times",
+      "score": 11.48,
       "hits": [
-        "b.c.",
-        "langley",
-        "surrey"
+        "langley"
       ]
     },
     {
-      "title": "Fantasy Football Week 16 Seahawks-Rams Start ’Em, Sit ’Em: Blake Corum, Emanuel Wilson and 9 Others",
-      "source": "Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRThsTTBSalhuN0JlUXMtdnRkMnM4a19OdlItY183MU9IUVJid1RmQXlPRElFTFI4M3BmTGt3OHFWZE9wTjVTc2pFTncxcGMtWGtJaHl4aGE0dmdLdDIzdG5MQW5sSFRLT0dLeDA2UmJkbzNsR0lIY3pRY2tnQlNvV19fN2hxVFpzMzVXbG1YOUZfVEl4ZE5UQkExUi1JaENRV3R2bFFaNFE4N3lxaUhaQllsYXgxWE1HbURRS1NOdC0?oc=5",
-      "ts": "2026-12-24T17:22:26+00:00",
+      "title": "Rams Week 16 injury report vs. Seahawks: Davante Adams out, Myles Garrett questionable with season on the line",
+      "source": "ClutchPoints",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbjJ4RnJIdHgwa01kb1hObDJsMlJwcnlGV1gzYkdDSXBRNXNka29vSm5xM0U2aFpVWUxiUDBGTTFXeUo4cDhlWUlxT2JZVmEyNWRGc2N4Y094aUhYTkQ4ZVRfY0J0WG5NTHA3eVB1eGpzcGF3cnhBdTk5NWVmYUtxem5udkxNTzFtR3d6S3ZwdW9ZRWdyZ3RLbjY1SkJvUGxLb3k0QmliOXVuSUVRR25BRHlHY2dETFIxaFZZREc0eDdVa0dRV3JKZGJpdWx0bGpMTV90X1dPOTdBOWc4cnQtUUo0eFYxUTNJ?oc=5",
+      "ts": "2026-12-25T10:00:57+00:00",
       "category": "Football",
       "section": "Teams",
       "feed": "GN Seahawks",
-      "score": 11.94,
+      "score": 11.41,
       "hits": [
-        "fantasy football",
+        "injury",
         "seahawks"
       ]
     },
     {
-      "title": "Blue Jays might have made a massive mistake in completed trade with the Angels",
-      "source": "Blue Jays Insider",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOazU1d1VxVDUtSm5RRXdjLWtJZ3VlZXlDMUtJZE1UUUt4QzlROGZYcUV6N2gyZldvWWNqNmNacnRUbFFWUDdZVHktZU5xS2UtQXlNcXJBOUg4MnFXd2NWUHhMeTMyQ25oT2JQOUxkdnZhcHU1Mi11WlJtc1ppSGRZb2ItUFRLaXh6TlpxOFB4UDdvTlNHQ01CaGw0VnYtWXJWR1VJejhtSzE1UEpDTFpsQkR2UjFGd0c4Y0wyY0dlTWJoT21kR2VoSkZCQnhGaGxxNXl3?oc=5",
-      "ts": "2026-12-24T20:35:39+00:00",
-      "category": "MLB",
+      "title": "Analysis: Key Takeaways From Seahawks' Final Injury Report Before Christmas Battle vs. Rams",
+      "source": "Emerald City Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRFhzc1RvX08yWXJuM0xWMlNaWjJqd05KQk1fYTlDNnhHcFQ0TDNZN1JhY0lkd2tIbDROZlhGc1N0cXJUTTFDcDNjQ3dSalFubmU5Wl9lTTdFOU1DX2tHZGRuUTc2NUo5UzFjengwUDRhWlpqSmZfTktmMWxFS19DZnR6clhTdTVRTG5ad0EtcXl6M3Vya0Y1S2F6Sl9IVlVjX193SWU1WVpyWWExMmw0cy1OTzVCSElCOU42T0l3?oc=5",
+      "ts": "2026-12-25T07:03:45+00:00",
+      "category": "Football",
       "section": "Teams",
-      "feed": "GN Blue Jays",
-      "score": 11.83,
+      "feed": "GN Seahawks",
+      "score": 10.99,
       "hits": [
-        "trade",
-        "blue jays",
-        "jays"
+        "injury",
+        "seahawks"
       ]
     }
   ],
@@ -403,37 +389,37 @@
     "Global News BC": "ok (10)",
     "Vancouver Is Awesome": "ok (20)",
     "Langley Advance Times": "ok (10)",
-    "GN Langley": "ok (24)",
-    "GN BC Hazards": "ok (41)",
+    "GN Langley": "ok (20)",
+    "GN BC Hazards": "ok (31)",
     "CBC Canada": "ok (20)",
     "CBC Politics": "ok (20)",
     "Globe and Mail Canada": "ok (100)",
     "CBC Business": "ok (20)",
     "Bank of Canada": "ok (10)",
     "GN Rates & Housing": "ok (100)",
-    "GN Tariffs & Trade": "ok (52)",
-    "GN Canada Post & Transport": "ok (24)",
-    "BBC World": "ok (25)",
+    "GN Tariffs & Trade": "ok (51)",
+    "GN Canada Post & Transport": "ok (23)",
+    "BBC World": "ok (26)",
     "CBC World": "ok (20)",
     "GN Geopolitics": "ok (100)",
-    "GN Pharmacy": "ok (97)",
-    "GN BC Health": "ok (9)",
+    "GN Pharmacy": "ok (85)",
+    "GN BC Health": "ok (39)",
     "GN Health Policy": "ok (0)",
-    "GN Canucks": "ok (100)",
+    "GN Canucks": "ok (95)",
     "ESPN NHL": "no element found: line 1, column 0",
     "GN Seahawks": "ok (100)",
     "ESPN NFL": "no element found: line 1, column 0",
-    "GN BC Lions": "ok (62)",
-    "GN Blue Jays": "ok (100)",
+    "GN BC Lions": "ok (53)",
+    "GN Blue Jays": "ok (89)",
     "GN Raptors": "ok (100)",
     "Electrek Tesla": "ok (150)",
     "GN Tesla": "ok (100)",
     "The Verge AI": "ok (10)",
     "GN AI": "ok (100)",
-    "GN Local Safety": "ok (37)",
-    "GN TransLink": "ok (16)",
-    "GN BC Election": "ok (80)",
-    "GN Cost of Living": "ok (34)",
+    "GN Local Safety": "ok (31)",
+    "GN TransLink": "ok (17)",
+    "GN BC Election": "ok (76)",
+    "GN Cost of Living": "ok (36)",
     "GN Apple": "ok (100)",
     "GN AI Health": "ok (0)",
     "fantasy": "no roster on this runner: carried over 0 items from previous feed",
